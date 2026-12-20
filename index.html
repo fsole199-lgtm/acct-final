@@ -622,4 +622,20 @@ render();
 })();</script><script>(async function(){try{if(!window.claude||!window.claude.use)return;const room=await window.claude.use("room");if(!room)return;
 const badge=document.getElementById('onlineBadge'),n=document.getElementById('onlineN');
 const draw=ps=>{const c=ps.filter(p=>p.kind==='viewer'&&!(p.isMe&&!p.sameTab)).length;n.textContent=String(Math.max(1,c));badge.style.display='inline-flex'};
-room.onPeers(ch=>draw(ch.peers),()=>{});room.presence({here:1}).catch(()=>{});}catch(e){}})();</script></body></html>
+room.onPeers(ch=>draw(ch.peers),()=>{});room.presence({here:1}).catch(()=>{});}catch(e){}})();</script><script>(function(){
+// Live "online now" counter for the GitHub Pages copy: anonymous random ids over a free public MQTT broker.
+if(window.claude)return;
+const badge=document.getElementById('onlineBadge'),n=document.getElementById('onlineN');if(!badge)return;
+const T='fsole-acctfinal-x7q3k/',me=Math.random().toString(36).slice(2,10),seen={};
+function draw(){const now=Date.now();let c=1;for(const k in seen){if(now-seen[k]<35000)c++;else delete seen[k]}n.textContent=String(c);badge.style.display='inline-flex'}
+const sc=document.createElement('script');sc.src='https://unpkg.com/mqtt@5.10.1/dist/mqtt.min.js';sc.async=true;
+sc.onload=()=>{try{const c=mqtt.connect('wss://broker.hivemq.com:8884/mqtt',{clientId:'af_'+me,clean:true,keepalive:30,reconnectPeriod:5000,will:{topic:T+'bye',payload:me,qos:0,retain:false}});
+ const hb=()=>c.connected&&c.publish(T+'hb',me);
+ c.on('connect',()=>{c.subscribe([T+'hb',T+'hello',T+'bye']);c.publish(T+'hello',me);hb();draw()});
+ c.on('message',(t,m)=>{const id=String(m);if(!/^[a-z0-9]{1,12}$/.test(id)||id===me)return;
+  if(t===T+'bye'){delete seen[id]}else{seen[id]=Date.now();if(t===T+'hello')hb()}draw()});
+ setInterval(()=>{hb();draw()},15000);
+ addEventListener('pagehide',()=>{try{c.publish(T+'bye',me);c.end(true)}catch(e){}});
+}catch(e){}};
+document.head.appendChild(sc);
+})();</script></body></html>
