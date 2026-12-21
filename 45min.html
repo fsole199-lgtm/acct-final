@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en" data-studio-theme="light" data-reading="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACCT 110 - 45-Minute Final Revision - Chapters 9, 10, 11, 12, 14</title>
+<meta name="description" content="A 45-minute revision pass over ACCT 110 chapters 9, 10, 11, 12 and 14: core ideas, formulas, worked examples, exam traps and 30 verified practice questions.">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f4f4f4; --panel:#ffffff; --panel-alt:#f0f2f6;
+  --txt:#202020; --muted:#505660; --dim:#626873;
+  --line:#d9dde4; --line-2:#a6afbd;
+  --indigo:#005ac5; --violet:#7042c1; --emerald:#007b54; --amber:#9b5900; --rose:#bd3049;
+  --on-accent:#ffffff;
+  --def-bg:#e5efff; --formula-bg:#eee6fa; --good-bg:#e1f3eb; --warn-bg:#fbe7eb; --memory-bg:#fff0d9;
+  --r:16px; --shadow:0 14px 34px -18px rgba(32,32,32,.16);
+}
+html[data-studio-theme=dark]{
+  color-scheme:dark;
+  --bg:#09090b; --panel:#19191e; --panel-alt:#24242d;
+  --txt:#fafafa; --muted:#c7c9d2; --dim:#aeb2bf;
+  --line:#383a46; --line-2:#626777;
+  --indigo:#70b7ff; --violet:#c6a0ff; --emerald:#63e9ad; --amber:#ffd166; --rose:#ff829c;
+  --on-accent:#09090b;
+  --def-bg:#192d49; --formula-bg:#33264a; --good-bg:#173b30; --warn-bg:#462431; --memory-bg:#40351e;
+  --shadow:0 14px 34px -18px rgba(0,0,0,.65);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{
+  margin:0;background:var(--bg);color:var(--txt);overflow-x:clip;accent-color:var(--indigo);
+  font-family:'IBM Plex Sans','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;
+  font-size:16px;line-height:1.72;-webkit-font-smoothing:antialiased;direction:ltr;text-align:left;
+}
+html[data-reading=large] body{font-size:18.5px;line-height:1.85}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 10% 0%,color-mix(in srgb,var(--indigo) 8%,transparent),transparent 60%),
+    radial-gradient(ellipse at 95% 0%,color-mix(in srgb,var(--violet) 8%,transparent),transparent 60%);
+}
+::selection{background:var(--formula-bg);color:var(--txt)}
+
+.shell{position:relative;z-index:1;display:grid;grid-template-columns:286px minmax(0,1fr);min-height:100vh}
+@media(max-width:1080px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  .side{position:static!important;height:auto!important;border-right:none!important;border-bottom:1px solid var(--line)}
+}
+.side{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto;border-right:1px solid var(--line);
+  background:var(--panel);padding:20px 16px 36px}
+.side::-webkit-scrollbar{width:6px}
+.side::-webkit-scrollbar-thumb{background:var(--line-2);border-radius:99px}
+.brand{display:flex;gap:11px;align-items:center;padding:0 6px 16px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.brand-mark{width:42px;height:42px;border-radius:14px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,#005ac5,#7042c1);font-weight:800;font-size:12px;color:#fff;letter-spacing:.4px}
+.brand-t{font-size:13.5px;font-weight:800;line-height:1.3;color:var(--txt)}
+.brand-s{font-size:11.5px;color:var(--muted)}
+.nav-g{margin:12px 0 6px;padding:0 10px;font-size:11px;letter-spacing:.4px;color:var(--dim);font-weight:800;text-transform:uppercase}
+.nav{margin-bottom:14px}
+@media(max-width:1080px){.nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:4px}.nav-g{grid-column:1/-1}}
+.nav a{display:flex;gap:9px;align-items:center;text-decoration:none;color:var(--muted);font-size:13.2px;
+  padding:7px 10px;border-radius:11px;line-height:1.35;border:1px solid transparent;transition:.16s}
+.nav a:hover{color:var(--txt);background:var(--def-bg);border-color:var(--line)}
+.nav a.on{color:var(--txt);font-weight:700;background:var(--def-bg);border-color:var(--indigo)}
+.nav a .n{flex:0 0 auto;width:24px;height:22px;border-radius:7px;display:grid;place-items:center;
+  font-size:10.5px;font-weight:800;background:var(--panel-alt);color:var(--muted)}
+.nav a.on .n{background:var(--indigo);color:var(--on-accent)}
+.side-prog{margin:8px 0 0;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.sp-t{display:flex;justify-content:space-between;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:8px}
+.sp-bar{height:7px;border-radius:99px;background:var(--panel-alt);overflow:hidden}
+.sp-bar i{display:block;height:100%;width:0;border-radius:99px;background:var(--emerald);transition:width .4s ease}
+.main{padding:0 clamp(14px,3.8vw,54px) 110px;max-width:1060px;width:100%;justify-self:center;min-width:0}
+
+.studio-top{position:sticky;top:4px;z-index:45;display:flex;justify-content:space-between;align-items:center;
+  gap:10px;flex-wrap:wrap;margin:16px 0 0;padding:10px 14px;border:1px solid var(--line);
+  border-radius:12px;background:var(--panel);color:var(--muted);font-size:12px;box-shadow:var(--shadow)}
+.studio-top b{color:var(--indigo);letter-spacing:.6px}
+.studio-top-btns{display:flex;gap:8px;flex-wrap:wrap}
+.studio-top button{font:inherit;font-weight:700;color:var(--txt);background:var(--panel-alt);
+  border:1px solid var(--line-2);border-radius:8px;padding:7px 11px;min-height:36px;cursor:pointer;transition:.16s}
+.studio-top button:hover{border-color:var(--indigo)}
+
+.hero{padding:clamp(28px,5vw,52px) clamp(18px,3vw,36px) 30px;
+  background:linear-gradient(120deg,var(--def-bg),var(--formula-bg));
+  border:1px solid var(--line);border-radius:20px;margin:14px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--indigo);font-weight:800;margin-bottom:16px;border:1px solid var(--line);background:var(--def-bg);
+  padding:7px 15px;border-radius:99px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--emerald)}
+h1{font-size:clamp(28px,4.6vw,50px);line-height:1.1;margin:0 0 10px;letter-spacing:-1px;font-weight:800;
+  background:linear-gradient(110deg,var(--indigo),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-p{max-width:70ch;color:var(--muted);font-size:15.5px;line-height:1.9;margin:0}
+.hero-p b{color:var(--txt);font-weight:800}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stat{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:10px 16px;
+  display:flex;gap:8px;align-items:baseline;box-shadow:var(--shadow)}
+.stat b{font-size:19px;font-weight:800;color:var(--indigo)}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:600}
+
+.sec{padding-top:clamp(40px,5.5vw,62px);scroll-margin-top:58px}
+.sec-head{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px}
+.sec-num{flex:0 0 auto;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  font-weight:800;font-size:14px;color:#fff;background:linear-gradient(135deg,#005ac5,#7042c1)}
+.sec-t{min-width:0;flex:1}
+.sec-t h2{font-size:clamp(20px,2.5vw,27px);margin:0;line-height:1.3;letter-spacing:-.3px;font-weight:800;color:var(--txt)}
+.sec-t .en{display:block;font-size:12px;letter-spacing:1.7px;text-transform:uppercase;color:var(--indigo);font-weight:800;margin-bottom:4px}
+.sec-t .sub{display:block;font-size:13.5px;color:var(--muted);font-weight:600;margin-top:4px}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 22px;margin-bottom:15px;box-shadow:var(--shadow)}
+.zero{border-radius:16px;padding:18px 21px;margin:0 0 15px;background:var(--memory-bg);
+  border:1px solid var(--amber);border-left:4px solid var(--amber)}
+.zero-label{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;
+  color:var(--on-accent);background:var(--amber);padding:3px 12px;border-radius:99px;margin-bottom:11px;letter-spacing:.6px}
+.zero p{margin:0;font-size:15.3px;line-height:1.95;color:var(--txt)}
+.zero p+p{margin-top:11px}
+.def{border-left:4px solid var(--indigo)}
+.def .lbl{display:inline-block;font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo);margin-bottom:7px}
+.def .term{font-size:17px;font-weight:800;color:var(--txt);margin:0 0 8px;line-height:1.35}
+.def p{margin:0;font-size:14.8px;line-height:1.85;color:var(--txt)}
+.def p+p{margin-top:9px}
+.def ul{margin:9px 0 0;padding-left:20px;font-size:14.6px;line-height:1.8}
+.def li+li{margin-top:5px}
+.kw{background:var(--def-bg);color:var(--indigo);border-bottom:1.5px solid var(--indigo);padding:1px 6px;border-radius:5px;font-weight:700}
+.kw.g{background:var(--good-bg);color:var(--emerald);border-bottom-color:var(--emerald)}
+.kw.r{background:var(--warn-bg);color:var(--rose);border-bottom-color:var(--rose)}
+.kw.a{background:var(--memory-bg);color:var(--amber);border-bottom-color:var(--amber)}
+.formula{text-align:center;margin:12px 0 0;padding:12px 16px;border-radius:12px;background:var(--formula-bg);
+  border:1px dashed var(--violet);font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  font-size:14.2px;font-weight:800;color:var(--violet);overflow-x:auto}
+.sym{margin:10px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.sym li{padding:4px 0;border-bottom:1px dashed var(--line)}
+.sym li:last-child{border-bottom:none}
+.sym b{color:var(--txt);font-family:ui-monospace,Menlo,Consolas,monospace}
+
+.trap-box{border-radius:14px;padding:14px 18px;margin:0 0 16px;background:var(--warn-bg);
+  border:1px solid var(--rose);border-left:4px solid var(--rose)}
+.trap-box small.warn{display:inline-block;font-size:10.5px;letter-spacing:1.4px;font-weight:800;
+  color:var(--on-accent);background:var(--rose);padding:2px 9px;border-radius:99px;margin-bottom:8px}
+.trap-box ul{margin:0;padding-left:20px;font-size:14.4px;font-weight:600;color:var(--txt);line-height:1.8}
+.trap-box li+li{margin-top:6px}
+
+.tbl-wrap{border:1px solid var(--line);border-radius:16px;overflow-x:auto;background:var(--panel);margin-bottom:16px;box-shadow:var(--shadow)}
+.cmp{width:100%;border-collapse:collapse;font-size:13.8px;min-width:460px}
+.cmp th,.cmp td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+.cmp thead th{font-size:12px;color:var(--indigo);font-weight:800;background:var(--def-bg);border-bottom:1.5px solid var(--line-2)}
+.cmp tbody tr:last-child td{border-bottom:none}
+.cmp td:first-child{font-weight:800;color:var(--txt)}
+.cmp .ok{color:var(--emerald);font-weight:800}
+.cmp .no{color:var(--rose);font-weight:800}
+
+.viz{border-radius:var(--r);border:1px solid var(--line);margin:0 0 18px;overflow:hidden;background:var(--panel);box-shadow:var(--shadow)}
+.viz-head{display:flex;align-items:center;gap:10px;padding:13px 18px;border-bottom:1px solid var(--line);background:var(--def-bg);flex-wrap:wrap}
+.viz-head .badge{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800;color:var(--emerald);
+  border:1px solid var(--emerald);background:var(--good-bg);padding:3px 10px;border-radius:99px}
+.viz-head h3{margin:0;font-size:14.5px;font-weight:800;color:var(--txt)}
+.viz-body{padding:18px}
+.viz-body svg{width:100%;height:auto;display:block}
+.viz-body svg text{font-family:'IBM Plex Sans','Segoe UI',system-ui,sans-serif}
+
+.work{background:var(--panel-alt);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0 0}
+.work h4{margin:0 0 10px;font-size:13.5px;color:var(--indigo);letter-spacing:.5px;text-transform:uppercase}
+.work ol{margin:0;padding-left:20px;font-size:14.4px;line-height:1.85}
+.work li+li{margin-top:7px}
+.work .ans{margin-top:12px;padding:9px 13px;border-radius:10px;background:var(--good-bg);
+  border:1px solid var(--emerald);color:var(--emerald);font-weight:800;font-size:14.2px}
+.jrnl{width:100%;border-collapse:collapse;font-size:13.4px;margin-top:10px;
+  font-family:ui-monospace,Menlo,Consolas,monospace}
+.jrnl th,.jrnl td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left}
+.jrnl thead th{color:var(--indigo);font-weight:800;background:var(--def-bg);font-size:11.5px;letter-spacing:.5px}
+.jrnl td.num{text-align:right;white-space:nowrap}
+.jrnl td.ind{padding-left:34px;color:var(--muted)}
+
+.lab{border:1px solid var(--violet);border-radius:16px;padding:18px 20px;margin:0 0 16px;background:var(--panel);box-shadow:var(--shadow)}
+.lab small{color:var(--violet);font-weight:800;letter-spacing:1.2px;font-size:10.5px}
+.lab h3{margin:5px 0 12px;font-size:16px;color:var(--txt)}
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.lab label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px}
+.lab input,.lab select{width:100%;font:inherit;font-size:14px;color:var(--txt);background:var(--panel-alt);
+  border:1px solid var(--line-2);border-radius:9px;padding:8px 10px}
+.lab-out{margin-top:14px;padding:12px 15px;border-radius:12px;background:var(--formula-bg);
+  border:1px dashed var(--violet);font-size:14.4px;font-weight:700;color:var(--txt);line-height:1.8}
+.lab-out b{color:var(--violet);font-family:ui-monospace,Menlo,Consolas,monospace}
+
+.q{border:1px solid var(--line);border-radius:15px;padding:17px 19px;margin:0 0 13px;background:var(--panel);box-shadow:var(--shadow)}
+.q-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.q-id{font-size:11px;font-weight:800;color:var(--on-accent);background:var(--indigo);padding:3px 10px;border-radius:99px;letter-spacing:.5px}
+.q-tag{font-size:11px;font-weight:700;color:var(--muted);border:1px solid var(--line);padding:3px 9px;border-radius:99px}
+.q-stem{font-size:15px;line-height:1.8;color:var(--txt);margin:0 0 10px}
+.q-data{margin:10px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.q-data table{width:100%;border-collapse:collapse;font-size:13.4px}
+.q-data td{padding:6px 12px;border-bottom:1px solid var(--line)}
+.q-data tr:last-child td{border-bottom:none}
+.q-data td:last-child{text-align:right;white-space:nowrap;font-family:ui-monospace,Menlo,Consolas,monospace}
+.q-list{list-style:none;margin:10px 0;padding:0;counter-reset:qopt}
+.q-list li{margin:0 0 7px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;font:inherit;font-size:14.2px;
+  cursor:pointer;border:1px solid var(--line-2);border-radius:11px;padding:9px 13px;
+  background:var(--panel-alt);color:var(--txt);transition:.15s}
+.opt:hover{border-color:var(--indigo);background:var(--def-bg)}
+.opt .ltr-badge{flex:0 0 auto;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;
+  font-size:11px;font-weight:800;background:var(--panel);border:1px solid var(--line-2);color:var(--muted)}
+.opt.correct{background:var(--good-bg);border-color:var(--emerald);color:var(--emerald);font-weight:700}
+.opt.correct .ltr-badge{background:var(--emerald);color:var(--on-accent);border-color:var(--emerald)}
+.opt.wrong{background:var(--warn-bg);border-color:var(--rose);color:var(--rose)}
+.opt.wrong .ltr-badge{background:var(--rose);color:var(--on-accent);border-color:var(--rose)}
+.q-reveal{font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;border:1px solid var(--line-2);
+  border-radius:9px;padding:7px 13px;background:var(--panel-alt);color:var(--txt);transition:.15s}
+.q-reveal:hover{border-color:var(--emerald);color:var(--emerald)}
+.q-exp{display:none;margin-top:12px;padding:13px 16px;border-radius:12px;background:var(--good-bg);
+  border:1px solid var(--emerald);font-size:14.2px;line-height:1.85;color:var(--txt)}
+.q-exp.show{display:block}
+.q-exp .why{font-weight:800;color:var(--emerald);display:block;margin-bottom:5px}
+.q-exp .steps{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.2px;background:var(--panel);
+  border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin:9px 0;overflow-x:auto;color:var(--txt)}
+.q-exp .distract{margin:9px 0 0;padding-left:19px;font-size:13.6px;color:var(--muted)}
+.q-exp .distract li+li{margin-top:4px}
+
+.fc-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:11px}
+.fc{border:1px solid var(--line);border-radius:14px;background:var(--panel-alt);padding:15px 16px;
+  cursor:pointer;min-height:104px;display:flex;flex-direction:column;justify-content:center;transition:.16s;box-shadow:var(--shadow)}
+.fc:hover{border-color:var(--violet)}
+.fc .fc-q{font-size:14px;font-weight:800;color:var(--txt);line-height:1.6}
+.fc .fc-a{display:none;font-size:13.6px;color:var(--emerald);font-weight:700;margin-top:9px;
+  padding-top:9px;border-top:1px dashed var(--line);line-height:1.7}
+.fc.flip .fc-a{display:block}
+.fc .fc-hint{font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--dim);font-weight:800;margin-top:8px}
+.fc.flip .fc-hint{display:none}
+
+.gloss{width:100%;border-collapse:collapse;font-size:14px}
+.gloss th,.gloss td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.7}
+.gloss thead th{font-size:12px;color:var(--indigo);font-weight:800;background:var(--def-bg)}
+.gloss td:first-child{font-weight:800;white-space:nowrap;color:var(--txt)}
+.gloss tbody tr:last-child td{border-bottom:none}
+
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:11px;margin:4px 0 0}
+.plan div{border:1px solid var(--line);border-radius:13px;padding:13px 15px;background:var(--panel-alt)}
+.plan b{display:block;font-size:13.5px;color:var(--indigo);margin-bottom:3px}
+.plan span{font-size:13px;color:var(--muted);line-height:1.65}
+
+footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:12.5px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="shell"><aside class="side"><div class="brand"><div class="brand-mark">ACCT<br>110</div><div><div class="brand-t">ACCT 110 &middot; Final Revision</div><div class="brand-s">Chapters 9, 10, 11, 12, 14</div></div></div><div class="nav-g">The five chapters</div><div class="nav"><a href="#ch9"><span class="n">9</span><span>Plant Assets, Natural Resource</span></a><a href="#ch10"><span class="n">10</span><span>Current Liabilities and Provis</span></a><a href="#ch11"><span class="n">11</span><span>Long-Term Liabilities</span></a><a href="#ch12"><span class="n">12</span><span>Corporations</span></a><a href="#ch14"><span class="n">14</span><span>Statement of Cash Flows</span></a></div><div class="nav-g">Fast revision</div><div class="nav"><a href="#plan"><span class="n">45</span><span>How to spend the 45 minutes</span></a><a href="#flash"><span class="n">FC</span><span>Flashcards</span></a><a href="#gloss"><span class="n">AZ</span><span>Glossary</span></a></div><div class="side-prog"><div class="sp-t"><span>Questions done</span><span id="progLabel">0 / 30</span></div><div class="sp-bar"><i id="progBar"></i></div></div></aside><main class="main"><div class="studio-top"><b>ACCT 110 &middot; 45-MINUTE REVISION EDITION</b><div class="studio-top-btns"><button type="button" id="themeBtn" aria-pressed="false">&#9790; Dark mode</button><button type="button" id="readingBtn" aria-pressed="false">Aa &middot; Larger text</button><button type="button" id="resetBtn">Reset answers</button></div></div><header class="hero"><span class="eyebrow"><span class="dot"></span>Built from your 168-page practice file</span><h1>ACCT 110 &mdash; the 45-minute pass</h1><p class="hero-p">The practice file your professor gave you holds <b>187 multiple-choice questions, 95 written questions and 29 slide examples over 168 pages</b>. You are not going to finish it. This page is the other way round: the <b>core ideas of each chapter</b>, the formulas worth memorising, one fully worked example per chapter, the traps that cost marks, and then <b>30 questions taken from his own file</b> &mdash; chosen so that each one covers a different thing he tests. Every answer key here was re-computed and checked, not copied.</p><div class="stats"><div class="stat"><b>45</b><span>minutes end to end</span></div><div class="stat"><b>5</b><span>chapters: 9, 10, 11, 12, 14</span></div><div class="stat"><b>30</b><span>questions, his style</span></div><div class="stat"><b>38</b><span>flashcards</span></div><div class="stat"><b>47</b><span>answer checks passed</span></div></div></header><section class="sec" id="plan"><div class="sec-head"><div class="sec-num">45</div><div class="sec-t"><span class="en">Before you start</span><h2>How to spend the 45 minutes</h2><span class="sub">Read the explained-from-zero block, look at the diagram, memorise the formulas, then answer the questions. Do not read the worked example before you have tried a question.</span></div></div><div class="card"><div class="plan"><div><b>Minutes 0-13</b><span>Chapter 9. The biggest chapter and the biggest share of the exam. Do not leave it for last.</span></div><div><b>Minutes 13-20</b><span>Chapter 10. Short. The warranty expense / liability split is the only real difficulty.</span></div><div><b>Minutes 20-29</b><span>Chapter 11. Get the rate comparison and the discount-adds / premium-subtracts rule fixed in your head.</span></div><div><b>Minutes 29-38</b><span>Chapter 12. Almost pure mechanics: split at par, treasury at cost.</span></div><div><b>Minutes 38-48</b><span>Chapter 14. Classify first, then the indirect-method sign rules.</span></div><div><b>Last 7 minutes</b><span>Flashcards and the trap list. Those two sections alone catch most careless losses.</span></div></div></div><div class="trap-box"><small class="warn">ONE THING TO KNOW ABOUT THE FILE</small><ul><li>The file is titled <b>Chapters 9&ndash;14</b>, but it contains <b>no Chapter 13</b>. The chapters actually covered are 9, 10, 11, 12 and 14, and that is what this page covers. If your professor examines Chapter 13, it is not in the practice file and you need another source for it.</li><li>Chapter 9 carries <b>58 of the 187 multiple-choice questions</b> &mdash; nearly a third. Chapter 12 has 40 and Chapter 14 has 37. Chapter 10 is the smallest at 22. Spend your time in that proportion.</li></ul></div></section><section class="sec" id="ch9">
+<div class="sec-head">
+<div class="sec-num">9</div>
+<div class="sec-t">
+<span class="en">Chapter 9 &nbsp;&middot;&nbsp; about 13 minutes</span>
+<h2>Plant Assets, Natural Resources and Intangibles</h2>
+<span class="sub">LO 1-4 - cost, straight-line and units-of-activity depreciation, disposals, depletion; intangibles as definitions only</span>
+</div></div>
+<div class="zero"><span class="zero-label">EXPLAINED FROM ZERO</span>
+<p>A company buys things it will keep and use for years: land, a building, a delivery truck, a factory machine. These are <b>plant assets</b>. Your professor asks only three things about them, and every single question in this chapter is one of the three.</p>
+<p><b>Question 1 - what number goes into the asset account?</b> You paid for a truck, plus sales tax, plus painting the logo on the door, plus a one-year insurance policy. Not all of that is "the truck". The rule: anything you had to pay <i>once</i> to get the asset ready to use goes into the asset. Anything you pay <i>every year</i> to keep running it is an expense of that year.</p>
+<p><b>Question 2 - how much of that cost becomes expense each year?</b> The truck will serve you for 4 years, so you spread its cost over 4 years. That spreading is <b>depreciation</b>. It is not an attempt to say what the truck is worth; it is pure cost allocation.</p>
+<p><b>Question 3 - what happens when the asset leaves?</b> You sell the truck. Compare the cash you received with the truck's <b>book value</b> (cost minus accumulated depreciation) on that day. More cash than book value is a gain; less is a loss. That is all a gain or loss on disposal ever means.</p>
+</div>
+<div class="viz"><div class="viz-head"><span class="badge">Diagram</span><h3>Capital or revenue expenditure - the question behind every cost item</h3></div><div class="viz-body">
+<svg viewBox="0 0 920 300" role="img" aria-label="Decision flow: is a cost capitalized or expensed">
+  <defs><marker id="ar9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0 0 L10 5 L0 10 z" fill="var(--line-2)"/></marker></defs>
+  <rect x="14" y="118" width="196" height="64" rx="12" fill="var(--def-bg)" stroke="var(--indigo)" stroke-width="1.5"/>
+  <text x="112" y="144" text-anchor="middle" font-size="14" font-weight="700" fill="var(--txt)">You spent money on</text>
+  <text x="112" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="var(--txt)">a plant asset</text>
+  <line x1="212" y1="150" x2="266" y2="150" stroke="var(--line-2)" stroke-width="2" marker-end="url(#ar9)"/>
+  <rect x="270" y="104" width="214" height="92" rx="12" fill="var(--panel-alt)" stroke="var(--line-2)" stroke-width="1.5"/>
+  <text x="377" y="134" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--txt)">Does it recur every year,</text>
+  <text x="377" y="154" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--txt)">or only maintain the asset</text>
+  <text x="377" y="174" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--txt)">in working order?</text>
+  <path d="M486 136 L560 136 L560 62 L616 62" fill="none" stroke="var(--rose)" stroke-width="2" marker-end="url(#ar9)"/>
+  <text x="520" y="126" font-size="12" font-weight="800" fill="var(--rose)">YES</text>
+  <path d="M486 164 L560 164 L560 238 L616 238" fill="none" stroke="var(--emerald)" stroke-width="2" marker-end="url(#ar9)"/>
+  <text x="520" y="186" font-size="12" font-weight="800" fill="var(--emerald)">NO</text>
+  <rect x="620" y="26" width="286" height="76" rx="12" fill="var(--warn-bg)" stroke="var(--rose)" stroke-width="1.5"/>
+  <text x="763" y="52" text-anchor="middle" font-size="14" font-weight="800" fill="var(--rose)">REVENUE EXPENDITURE</text>
+  <text x="763" y="73" text-anchor="middle" font-size="12.5" fill="var(--txt)">Debit an expense this period</text>
+  <text x="763" y="91" text-anchor="middle" font-size="11" fill="var(--muted)">licence, annual insurance, oil change, repaint</text>
+  <rect x="620" y="202" width="286" height="76" rx="12" fill="var(--good-bg)" stroke="var(--emerald)" stroke-width="1.5"/>
+  <text x="763" y="228" text-anchor="middle" font-size="14" font-weight="800" fill="var(--emerald)">CAPITAL EXPENDITURE</text>
+  <text x="763" y="249" text-anchor="middle" font-size="12.5" fill="var(--txt)">Debit the plant asset account</text>
+  <text x="763" y="267" text-anchor="middle" font-size="11" fill="var(--muted)">sales tax, freight, installation, new engine</text>
+</svg></div></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Cost of a plant asset</p>Cost = cash price <b>plus all expenditures needed to get the asset ready for its intended use</b>. These are one-time, getting-ready costs, so they are <span class='kw'>capitalized</span> (added to the asset).<ul><li><b>In</b>: purchase price (net of any cash discount), sales tax, freight, installation, testing and trial runs, painting the company logo, a concrete slab poured for a machine, attorney fees, broker commission, unpaid past property taxes you assume for the seller.</li><li><b>Out</b>: motor-vehicle license (an annual operating cost) and the annual insurance policy (an expense or a prepayment). These recur every year, so they never become part of the asset.</li></ul></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Land vs Land Improvements</p><b>Land</b> has an unlimited life, so it is <span class='kw r'>never depreciated</span>. <b>Land Improvements</b> have a limited life, so they <span class='kw g'>are depreciated</span>.<ul><li>Into <b>Land</b>: purchase price, closing costs, broker commission, grading, filling, draining, clearing, excavation, and the <b>cost of demolishing an old building</b> that stood on the land when you bought it. Any cash received for <b>salvaged materials is subtracted</b>.</li><li>Into <b>Land Improvements</b>: paving a parking lot, driveways, lights, fences, sprinklers, signs.</li></ul></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Ordinary repairs vs additions and improvements</p><b>Ordinary repair</b> = a revenue expenditure. It only <i>maintains</i> the asset in working order. Debit an expense (Maintenance and Repairs Expense). Examples: oil change, tune-up, repainting walls, replacing a broken window, replacing worn gears.<br><b>Addition or improvement</b> = a capital expenditure. It <i>increases</i> the asset's efficiency, productive capacity or useful life. Debit the plant asset account. Examples: a new engine adding three years of life, a new wing on the warehouse, installing air conditioning where there was none, new shelving.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Depreciation - what it is and is not</p>Depreciation is the <b>allocation of an asset's cost to expense over its useful life</b>. It rests on the going-concern assumption.<ul><li>It is <span class='kw r'>not</span> a valuation of the asset.</li><li>It does <span class='kw r'>not</span> build up a fund of cash.</li><li>It does <span class='kw r'>not</span> apply to land.</li><li><b>Accumulated Depreciation</b> is a contra-asset on the statement of financial position, not an expense.</li><li><b>Management</b> chooses the method - not the auditors - and keeps the same method for the whole useful life (consistency).</li></ul>Three factors are needed: <b>cost</b>, <b>useful life</b> and <b>residual value</b>.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Revaluation model</p>An IFRS policy choice applied to a <b>whole class</b> of assets, with fair value measured at the reporting date. Steps: record depreciation for the year first, find the carrying amount, then compare it with fair value.<br>An increase is credited to <b>Revaluation Surplus</b>, which sits in <span class='kw'>equity</span> (accumulated other comprehensive income) - <span class='kw r'>never in income</span>. If a company does not use the model, land and equipment stay at historical cost.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Disposals: retire, discard, sell</p>Always <b>update depreciation to the date of disposal first</b>, then work with book value.<ul><li><b>Fully depreciated and retired</b>: book value is zero, so no gain or loss. Remove the cost and the accumulated depreciation.</li><li><b>Discarded with nothing received</b>: the loss equals the book value.</li><li><b>Sold</b>: proceeds &gt; book value is a <span class='kw g'>gain</span>; proceeds &lt; book value is a <span class='kw r'>loss</span>.</li></ul>In the entry, the asset account is always credited for its <b>full original cost</b> and Accumulated Depreciation is debited for its full balance.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Natural resources and depletion</p><b>Depletion</b> allocates the cost of a natural resource (a mine, a well, timber) to expense. The pattern is exactly units-of-activity.<br>Depletion is recorded on <b>every unit extracted</b>. Only the share belonging to units <b>sold</b> becomes cost of goods sold; the rest stays in <span class='kw'>inventory</span>, a current asset, until it is sold. A stated number of years of operation is <span class='kw r'>not used</span> in the calculation.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Intangible assets (definitions only)</p>Rights and privileges with <b>no physical substance</b>. A limited life is <span class='kw'>amortized</span>, never depreciated; an indefinite life is not amortized at all.<ul><li><b>Patent</b> - exclusive right to make, use and sell an invention, granted for 20 years. Limited life.</li><li><b>Copyright</b> - exclusive right to reproduce and sell an artistic or published work.</li><li><b>Trademark / trade name</b> - a word, phrase, jingle or symbol. Renewable indefinitely, so <span class='kw r'>not amortized</span>.</li><li><b>Franchise</b> - an intangible, so it is amortized.</li><li><b>Goodwill</b> - the value of a business's favourable attributes, recorded <b>only when a whole business is bought</b>. Not amortized.</li><li><b>Research costs are expensed as incurred</b>. Development costs that meet the conditions are capitalized.</li></ul></div>
+<div class="viz"><div class="viz-head"><span class="badge">Diagram</span><h3>Disposals - three steps, in this order</h3></div><div class="viz-body">
+<svg viewBox="0 0 920 232" role="img" aria-label="Disposal of a plant asset in three steps">
+  <defs><marker id="ar9b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0 0 L10 5 L0 10 z" fill="var(--line-2)"/></marker></defs>
+  <rect x="14" y="68" width="236" height="96" rx="12" fill="var(--memory-bg)" stroke="var(--amber)" stroke-width="1.5"/>
+  <text x="132" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="var(--amber)">STEP 1</text>
+  <text x="132" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--txt)">Record depreciation</text>
+  <text x="132" y="138" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--txt)">up to the disposal date</text>
+  <text x="132" y="156" text-anchor="middle" font-size="11.5" fill="var(--muted)">sold 1 July = 6/12 of a year</text>
+  <line x1="254" y1="116" x2="300" y2="116" stroke="var(--line-2)" stroke-width="2" marker-end="url(#ar9b)"/>
+  <rect x="304" y="68" width="236" height="96" rx="12" fill="var(--def-bg)" stroke="var(--indigo)" stroke-width="1.5"/>
+  <text x="422" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="var(--indigo)">STEP 2</text>
+  <text x="422" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="var(--txt)">Book value =</text>
+  <text x="422" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="var(--txt)">Cost - Accumulated dep.</text>
+  <text x="422" y="157" text-anchor="middle" font-size="11.5" fill="var(--muted)">use the UPDATED balance</text>
+  <line x1="544" y1="116" x2="590" y2="116" stroke="var(--line-2)" stroke-width="2" marker-end="url(#ar9b)"/>
+  <rect x="594" y="18" width="312" height="84" rx="12" fill="var(--good-bg)" stroke="var(--emerald)" stroke-width="1.5"/>
+  <text x="750" y="44" text-anchor="middle" font-size="12" font-weight="800" fill="var(--emerald)">PROCEEDS &gt; BOOK VALUE</text>
+  <text x="750" y="70" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">GAIN on disposal</text>
+  <text x="750" y="90" text-anchor="middle" font-size="11.5" fill="var(--muted)">credited, increases net income</text>
+  <rect x="594" y="130" width="312" height="84" rx="12" fill="var(--warn-bg)" stroke="var(--rose)" stroke-width="1.5"/>
+  <text x="750" y="156" text-anchor="middle" font-size="12" font-weight="800" fill="var(--rose)">PROCEEDS &lt; BOOK VALUE</text>
+  <text x="750" y="182" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">LOSS on disposal</text>
+  <text x="750" y="202" text-anchor="middle" font-size="11.5" fill="var(--muted)">debited, reduces net income</text>
+</svg></div></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Formulas you must be able to write from memory</span>
+<div class="formula">Straight-line depreciation = (Cost - Residual value) / Useful life in years</div>
+<ul class="sym">
+<li><b>Cost</b> &mdash; the full capitalized cost from Question 1, including sales tax, freight, installation</li>
+<li><b>Residual value</b> &mdash; what the asset is expected to be worth at the end of its life; also called salvage value</li>
+<li><b>Useful life</b> &mdash; in years</li>
+<li><b>when to use it</b> &mdash; Use when the asset gives roughly equal service every year - a building, office furniture, a warehouse.</li>
+</ul>
+<div class="formula">Partial-year straight-line = Annual depreciation x (Months held / 12)</div>
+<ul class="sym">
+<li><b>Months held</b> &mdash; count from the month of purchase to the year end. Bought 1 April and the year ends 31 December = 9 months</li>
+<li><b>when to use it</b> &mdash; Use whenever the asset was bought during the year, not on 1 January. This is the single most common trap in the chapter.</li>
+</ul>
+<div class="formula">Units-of-activity rate = (Cost - Residual value) / Total estimated units</div>
+<ul class="sym">
+<li><b>Total estimated units</b> &mdash; total hours, kilometres, miles or units of output over the whole life</li>
+<li><b>Depreciation for the period</b> &mdash; = rate x actual units used this period</li>
+<li><b>when to use it</b> &mdash; Use when the asset wears out by use rather than by time - a machine measured in hours, a truck in kilometres. A building is not measured in units, so straight-line fits it better.</li>
+</ul>
+<div class="formula">Gain or loss on disposal = Proceeds - Book value,  where Book value = Cost - Accumulated depreciation</div>
+<ul class="sym">
+<li><b>Proceeds</b> &mdash; the cash received; zero if the asset is simply discarded</li>
+<li><b>Accumulated depreciation</b> &mdash; the balance after updating depreciation up to the disposal date</li>
+<li><b>when to use it</b> &mdash; Use for every retirement, discard or sale. Update depreciation to the disposal date before you compute book value.</li>
+</ul>
+<div class="formula">Depletion per unit = (Cost - Residual value) / Total estimated units,   Depletion = per unit x units extracted</div>
+<ul class="sym">
+<li><b>Units extracted</b> &mdash; not units sold - depletion is recorded on everything taken out of the ground</li>
+<li><b>Residual value</b> &mdash; what the land is expected to be worth once the resource is gone</li>
+<li><b>when to use it</b> &mdash; Use for mines, wells and timber. Then split: units sold go to cost of goods sold, units unsold stay in inventory.</li>
+</ul>
+</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Worked example &mdash; every step shown</span><p class="term">One asset, start to finish</p><p style="font-size:14.8px;line-height:1.85;margin:0">Riyadh Freight buys a delivery van on <b>1 April 2025</b>. Cash price &euro;88,000, sales tax &euro;4,400, logo painted on the doors &euro;1,600, motor-vehicle licence &euro;600, one-year insurance policy &euro;2,200. Residual value &euro;12,000, useful life 5 years, straight-line. On <b>30 September 2027</b> the van is sold for &euro;60,000 cash.</p>
+<div class="work"><h4>Working</h4><ol>
+<li><b>Cost.</b> Take the price plus the one-time getting-ready costs: 88,000 + 4,400 sales tax + 1,600 logo = <b>&euro;94,000</b>. The &euro;600 licence and the &euro;2,200 insurance are annual operating costs and are expensed, so they never touch the van account.</li>
+<li><b>Annual depreciation.</b> (94,000 - 12,000) / 5 = <b>&euro;16,400 a year</b>.</li>
+<li><b>2025 - a part year.</b> Bought 1 April, so 9 months: 16,400 x 9/12 = <b>&euro;12,300</b>.</li>
+<li><b>2026 - a full year.</b> <b>&euro;16,400</b>.</li>
+<li><b>2027 up to the sale.</b> Sold 30 September, so 9 months again: 16,400 x 9/12 = <b>&euro;12,300</b>. This entry must be made <i>before</i> the disposal entry.</li>
+<li><b>Accumulated depreciation at the sale date.</b> 12,300 + 16,400 + 12,300 = <b>&euro;41,000</b>.</li>
+<li><b>Book value.</b> 94,000 - 41,000 = <b>&euro;53,000</b>.</li>
+<li><b>Gain or loss.</b> Proceeds 60,000 - book value 53,000 = <b>&euro;7,000 gain</b>.</li>
+</ol>
+<table class="jrnl"><thead><tr><th>Date</th><th>Account titles</th><th style="text-align:right">Debit</th><th style="text-align:right">Credit</th></tr></thead><tbody>
+<tr><td>30 Sep 2027</td><td>Depreciation Expense</td><td class="num">12,300</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Accumulated Depreciation - Equipment</td><td class="num"></td><td class="num">12,300</td></tr>
+<tr><td>30 Sep 2027</td><td>Cash</td><td class="num">60,000</td><td class="num"></td></tr>
+<tr><td></td><td>Accumulated Depreciation - Equipment</td><td class="num">41,000</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Equipment</td><td class="num"></td><td class="num">94,000</td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Gain on Disposal of Plant Assets</td><td class="num"></td><td class="num">7,000</td></tr>
+</tbody></table>
+<div class="ans">Cost &euro;94,000 | Accumulated depreciation &euro;41,000 | Book value &euro;53,000 | Gain &euro;7,000</div></div>
+<p style="margin:12px 0 0;font-size:14.2px;line-height:1.85;color:var(--txt)">Notice that the Equipment account is credited for the <b>full original cost</b> of &euro;94,000 and Accumulated Depreciation is debited for its <b>whole balance</b> of &euro;41,000. Neither is netted.</p></div>
+<div class="lab"><small>MINI LAB</small><h3>Depreciation calculator</h3>
+<div class="lab-grid">
+  <div><label for="l9-cost">Cost</label><input id="l9-cost" type="number" value="94000"></div>
+  <div><label for="l9-res">Residual value</label><input id="l9-res" type="number" value="12000"></div>
+  <div><label for="l9-life">Useful life (years)</label><input id="l9-life" type="number" value="5"></div>
+  <div><label for="l9-mon">Months held this year</label><input id="l9-mon" type="number" value="9" min="1" max="12"></div>
+  <div><label for="l9-tot">Total units over life (km)</label><input id="l9-tot" type="number" value="200000"></div>
+  <div><label for="l9-use">Units used this period (km)</label><input id="l9-use" type="number" value="45000"></div>
+</div>
+<div class="lab-out" id="l9-out"></div>
+</div>
+<div class="trap-box"><small class="warn">EXAM TRAPS IN THIS CHAPTER</small><ul>
+<li>A <b>motor-vehicle license</b> and an <b>annual insurance policy</b> are never part of an asset's cost. They appear in almost every cost question purely as distractors.</li>
+<li><b>Paving, lighting and fencing go to Land Improvements, not Land.</b> A tempting wrong option always adds them into Land.</li>
+<li>Salvage proceeds from a demolished building are <b>subtracted</b> from the cost of land, not added.</li>
+<li>If the purchase date is not 1 January, you must prorate by months. An option equal to the full year's depreciation is always offered.</li>
+<li>On a sale, <b>record depreciation up to the disposal date first</b>. Skipping that step gives the wrong book value and the wrong gain or loss.</li>
+<li>A <b>revaluation increase goes to equity</b>, not to income. An option that calls it a gain is wrong.</li>
+<li>Depletion uses <b>tons extracted</b>, and the number of years the mine will operate is irrelevant - it is there to pull you away from the per-unit rate.</li>
+<li><b>Research costs are expensed.</b> They are never shown as an intangible asset on the statement of financial position.</li>
+</ul></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Practice &mdash; 6 questions</span><p style="font-size:14.2px;color:var(--muted);margin:0 0 4px">Every question below is taken from your professor's own practice file, and every key was re-checked by calculation.</p></div>
+<div class="q" id="q9_3" data-qid="9.3" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q1 &nbsp;&middot;&nbsp; 9.3</span>
+<span class="q-tag">LO 1 - Cost of land - Medium</span>
+</div>
+<p class="q-stem">Hull Company acquires land for $86,000 cash. Additional costs are as follows:</p>
+<div class="q-data"><table><tbody>
+<tr><td>Removal of shed</td><td>$ 300</td></tr>
+<tr><td>Filling and grading</td><td>1,500</td></tr>
+<tr><td>Salvage value of lumber of shed</td><td>120</td></tr>
+<tr><td>Broker commission</td><td>1,530</td></tr>
+<tr><td>Paving of parking lot</td><td>10,000</td></tr>
+<tr><td>Closing costs</td><td>560</td></tr>
+</tbody></table></div>
+<p class="q-stem">Hull will record the acquisition cost of the land as</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$86,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$88,090.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$89,990.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$89,770.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; Everything that prepares the land itself goes into Land; the paving does not, and the salvage is subtracted.</span>
+<div class="steps">86,000 + 300 + 1,500 - 120 + 1,530 + 560 = $89,770</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) $88,090</b> = 86,000 + 1,530 broker + 560 closing. It drops the shed removal and the filling and grading - both of which prepare the land for use and belong in Land.</li>
+<li><b>c) $89,990</b> matches no consistent treatment of the items. If you land on it, you have made an arithmetic slip rather than a conceptual one.</li>
+<li><b>The real decision in this question</b> is the $10,000 paving. Adding it would give $99,770 - paving has a limited life, so it is a <b>Land Improvement</b>, and the $120 salvage must be <b>subtracted</b>.</li>
+</ul></div></div>
+<div class="q" id="q9_5" data-qid="9.5" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q2 &nbsp;&middot;&nbsp; 9.5</span>
+<span class="q-tag">LO 1 - Cost of equipment - Medium</span>
+</div>
+<p class="q-stem">Engler Company purchases a new delivery truck for $56,000. The sales taxes are $3,000. The logo of the company is painted on the side of the truck for $1,200. The truck license is $120. The truck undergoes safety testing for $220. What does Engler record as the cost of the new truck?</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$60,540</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$60,420</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$59,000</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$58,420</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; Sales tax, the logo and safety testing are one-time costs of getting the truck ready. The license is an annual operating cost.</span>
+<div class="steps">56,000 + 3,000 sales tax + 1,200 logo + 220 safety testing = $60,420<br>(the $120 license is an operating expense)</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) $60,540</b> is the trap: it includes the $120 motor-vehicle license. A license is paid every year, so it is expensed, never capitalized.</li>
+<li><b>c) $59,000</b> counts only the price and sales tax and drops the logo and testing.</li>
+<li><b>d) $58,420</b> matches no consistent combination of the figures - it is there to catch an arithmetic slip.</li>
+</ul></div></div>
+<div class="q" id="q9_20" data-qid="9.20" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q3 &nbsp;&middot;&nbsp; 9.20</span>
+<span class="q-tag">LO 2 - Partial-year straight-line - Medium</span>
+</div>
+<p class="q-stem">A company purchased factory equipment on April 1, 2024, for &euro;240,000. It is estimated that the equipment will have a &euro;30,000 residual value at the end of its 10-year useful life. Using the straight-line method of depreciation, the amount to be recorded as depreciation expense at December 31, 2024, is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;24,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;21,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;15,750.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>&euro;18,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; The equipment was owned for only 9 of the 12 months, so the full annual charge must be prorated.</span>
+<div class="steps">(240,000 - 30,000) / 10 = 21,000 per year<br>21,000 x 9/12 (April to December) = &amp;euro;15,750</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) &euro;21,000</b> is the full annual figure - the classic trap for anyone who missed the April purchase date.</li>
+<li><b>a) &euro;24,000</b> ignores the residual value: 240,000 / 10.</li>
+<li><b>d) &euro;18,000</b> prorates correctly but forgets the residual value: 240,000 / 10 x 9/12. Residual first, months second.</li>
+</ul></div></div>
+<div class="q" id="q9_30" data-qid="9.30" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q4 &nbsp;&middot;&nbsp; 9.30</span>
+<span class="q-tag">LO 2 - Units-of-activity - Medium</span>
+</div>
+<p class="q-stem">A factory machine was purchased for $175,000 on January 1, 2024. It was estimated that it would have a $35,000 residual value at the end of its 5-year useful life. It was also estimated that the machine would run 40,000 hours in 5 years. The company ran the machine for 4,000 actual hours in 2024. If the company uses the units-of-activity method of depreciation, the amount of depreciation expense for 2024 would be</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$17,500.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$28,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$35,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$14,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; Find the rate per hour first, then multiply by the hours actually used. The 5-year life is not used at all.</span>
+<div class="steps">(175,000 - 35,000) / 40,000 hours = $3.50 per hour<br>$3.50 x 4,000 hours = $14,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) $28,000</b> is the straight-line answer: (175,000 - 35,000) / 5. The question asks for units-of-activity.</li>
+<li><b>a) $17,500</b> uses the full cost rather than the depreciable cost in the rate: 175,000 / 40,000 x 4,000.</li>
+<li><b>c) $35,000</b> is just the residual value, offered to see whether you are reading the numbers or matching them.</li>
+</ul></div></div>
+<div class="q" id="q9_45" data-qid="9.45" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q5 &nbsp;&middot;&nbsp; 9.45</span>
+<span class="q-tag">LO 3 - Sale of a plant asset - Medium</span>
+</div>
+<p class="q-stem">On July 1, 2024, Hale Kennels sells equipment for $80,000. The equipment originally cost $300,000 and had an estimated 5-year life and an expected residual value of $50,000. The accumulated depreciation account had a balance of $225,000 on January 1, 2024, using the straight-line method. The gain or loss on disposal is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$45,000 gain.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$30,000 loss.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$45,000 loss.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$30,000 gain.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; Depreciation must be brought up to the disposal date before book value is computed. The sale is on 1 July, so half a year is added.</span>
+<div class="steps">Depreciation to July 1 = (300,000 - 50,000) / 5 x 6/12 = 25,000<br>Accumulated depreciation = 225,000 + 25,000 = 250,000<br>Book value = 300,000 - 250,000 = 50,000<br>Gain = 80,000 - 50,000 = $30,000 gain</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) $45,000 gain</b> and <b>c) $45,000 loss</b> both come from forgetting the residual value: 300,000 / 5 = 60,000 a year, half a year 30,000, accumulated 255,000, book value 45,000. Note that 45,000 is a <b>book value</b> there, not a gain at all.</li>
+<li><b>b) $30,000 loss</b> has the right figure with the wrong direction. The cash received of 80,000 exceeds the book value of 50,000, so it must be a gain.</li>
+<li>The decisive move is step 1: <b>never compute book value from a 1 January accumulated depreciation balance</b> when the sale happens mid-year.</li>
+</ul></div></div>
+<div class="q" id="q9_49" data-qid="9.49" data-ans="a">
+<div class="q-top">
+<span class="q-id">Q6 &nbsp;&middot;&nbsp; 9.49</span>
+<span class="q-tag">LO 4 - Depletion - Medium</span>
+</div>
+<p class="q-stem">A coal company invests &euro;12 million in a mine estimated to have 20 million tons of coal and no residual value. It is expected that the mine will be in operation for 5 years. In the first year, 1,000,000 tons of coal are extracted and sold. What is the depletion for the first year?</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;600,000</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;240,000</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;60,000</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>Cannot be determined from the information provided.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: a) &nbsp;&middot;&nbsp; Depletion is a units-of-activity calculation: cost per ton, times tons extracted. The 5-year life is irrelevant.</span>
+<div class="steps">12,000,000 / 20,000,000 tons = &amp;euro;0.60 per ton<br>&amp;euro;0.60 x 1,000,000 tons = &amp;euro;600,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) &euro;240,000</b> and <b>c) &euro;60,000</b> both come from dragging the 5-year life into the arithmetic. The expected life in years plays <b>no part</b> in a depletion calculation.</li>
+<li><b>d) Cannot be determined</b> is tempting because the question supplies an extra, unusable figure. All the data you need is there.</li>
+<li>Note that here extracted = sold, so the whole &euro;600,000 goes to cost of goods sold. If fewer tons had been sold, the remainder would sit in <b>inventory</b>.</li>
+</ul></div></div>
+</section><section class="sec" id="ch10">
+<div class="sec-head">
+<div class="sec-num">10</div>
+<div class="sec-t">
+<span class="en">Chapter 10 &nbsp;&middot;&nbsp; about 7 minutes</span>
+<h2>Current Liabilities and Provisions</h2>
+<span class="sub">Social Security taxes, bonuses and current maturities; provisions and warranties; reporting, working capital and the current ratio</span>
+</div></div>
+<div class="zero"><span class="zero-label">EXPLAINED FROM ZERO</span>
+<p>A <b>current liability</b> is something you owe that will be settled within one year out of current assets. This chapter is short, and almost all of it is about one idea: <b>when does an obligation become a liability on your books, and for how much?</b></p>
+<p>Start with the easy case. You pay an employee 10,000 but hand them only 8,000, because you held back 2,000 for Social Security and income tax. That 2,000 is not your expense - it was always part of the employee's gross pay. You are just <b>holding it for the government</b>, and you must send it soon. So it is a <b>current liability</b>.</p>
+<p>Now the harder case. You sell 1,000 phones with a one-year warranty. You do not know which phones will break or when. But you know roughly how many and roughly what a repair costs. IFRS calls that a <b>provision</b>: a liability of uncertain timing or amount. You record it when a payment is <b>probable</b> and the amount can be <b>reliably estimated</b>.</p>
+<p>The last idea is measurement. <b>Working capital</b> and the <b>current ratio</b> both compare current assets with current liabilities - one as a subtraction, one as a division. Long-term items never enter either one.</p>
+</div>
+<div class="viz"><div class="viz-head"><span class="badge">Diagram</span><h3>Warranty expense and the year-end liability are two different numbers</h3></div><div class="viz-body">
+<svg viewBox="0 0 920 258" role="img" aria-label="Warranty expense versus year-end warranty liability">
+  <text x="20" y="28" font-size="12" font-weight="800" fill="var(--indigo)">YEAR OF SALE</text>
+  <rect x="20" y="42" width="400" height="72" rx="12" fill="var(--def-bg)" stroke="var(--indigo)" stroke-width="1.5"/>
+  <text x="220" y="68" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--txt)">Record the whole expected cost as expense</text>
+  <text x="220" y="92" text-anchor="middle" font-size="13" fill="var(--txt)">units sold x defect rate x cost per repair</text>
+  <text x="220" y="108" text-anchor="middle" font-size="11.5" fill="var(--muted)">matched with the revenue, classified as a selling expense</text>
+  <rect x="20" y="132" width="400" height="56" rx="12" fill="var(--panel-alt)" stroke="var(--line-2)" stroke-width="1.5"/>
+  <text x="220" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="var(--txt)">During the year, real repairs are honored</text>
+  <text x="220" y="176" text-anchor="middle" font-size="12" fill="var(--muted)">these reduce the liability you set up</text>
+  <line x1="436" y1="115" x2="484" y2="115" stroke="var(--line-2)" stroke-width="2"/>
+  <line x1="436" y1="160" x2="484" y2="160" stroke="var(--line-2)" stroke-width="2"/>
+  <path d="M484 115 L484 160" stroke="var(--line-2)" stroke-width="2"/>
+  <path d="M484 137 L528 137" stroke="var(--line-2)" stroke-width="2"/>
+  <rect x="532" y="42" width="374" height="78" rx="12" fill="var(--good-bg)" stroke="var(--emerald)" stroke-width="1.5"/>
+  <text x="719" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="var(--emerald)">ASKED FOR THE EXPENSE?</text>
+  <text x="719" y="92" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">= full estimate</text>
+  <text x="719" y="110" text-anchor="middle" font-size="11.5" fill="var(--muted)">do not subtract anything</text>
+  <rect x="532" y="150" width="374" height="88" rx="12" fill="var(--memory-bg)" stroke="var(--amber)" stroke-width="1.5"/>
+  <text x="719" y="174" text-anchor="middle" font-size="12" font-weight="800" fill="var(--amber)">ASKED FOR THE YEAR-END LIABILITY?</text>
+  <text x="719" y="200" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">= estimate - claims honored</text>
+  <text x="719" y="222" text-anchor="middle" font-size="11.5" fill="var(--muted)">this is the number on the statement of financial position</text>
+</svg></div></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Payroll deductions</p>Social Security taxes and income taxes withheld are <b>mandatory</b> deductions; union dues are <b>voluntary</b>. All three are payroll deductions.<br>Amounts withheld but not yet sent to the government are a <span class='kw'>current liability</span> (Social Security Taxes Payable). They are <span class='kw r'>not the company's expense</span> - they are part of the employees' gross pay, and they are not a reduction of revenue.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Bonus and profit-sharing plans</p>A bonus earned on this year's income is an <b>expense of this year</b> and is owed at year end, so it is accrued even if it is paid in February.<br>Entry at 31 December: debit <b>Salaries and Wages Expense</b>, credit <b>Profit-Sharing Bonus Payable</b> (a current liability). When it is paid: debit the payable, credit Cash.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Current maturities of long-term debt</p>The portion of long-term debt that falls due <b>within the next year</b> is reported as a current liability; the rest stays non-current.<br>Key point your professor tests directly: <span class='kw a'>no adjusting entry is needed</span>. The amount is simply classified when the statement of financial position is prepared.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Provisions</p>A <b>provision</b> is a liability of <b>uncertain timing or amount</b>. It may be reported as current or non-current.<br>Record it when the outflow is <b>probable</b> and the amount can be <b>reliably estimated</b>. Remote or reasonably possible is not enough.<br>Common examples: warranty and product guarantee obligations, pending lawsuits, environmental damage.<br>Provisions carry <b>more</b> uncertainty than other liabilities, not less.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Product warranties</p>Warranty expense is recognized in the <b>period of the sale</b>, matched with the revenue it relates to - not in the period the repairs actually happen. It is classified as a <b>selling expense</b>.<br>Two different numbers are asked for, and reading which one is wanted is most of the question:<ul><li><b>Warranty expense for the year</b> = estimated units x cost per unit.</li><li><b>Year-end warranty liability</b> = that expense <b>minus</b> the cost of claims already honored during the year.</li></ul></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Reporting and the two ratios</p>By custom many companies list <b>notes payable first</b> among current liabilities. Under IFRS, companies often present current liabilities <b>after</b> non-current liabilities, and equity before liabilities.<br>Under <b>U.S. GAAP</b> the order flips: liabilities are shown before equity, and current liabilities before long-term liabilities. A contingent liability that is probable and estimable is recorded under both frameworks; IFRS calls that a provision and keeps the term "contingent liability" for items it does <b>not</b> record.</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Formulas you must be able to write from memory</span>
+<div class="formula">Warranty expense = Units sold x Expected defect rate x Average repair cost</div>
+<ul class="sym">
+<li><b>Units sold</b> &mdash; the number sold this period</li>
+<li><b>Expected defect rate</b> &mdash; the percentage expected to be defective</li>
+<li><b>Average repair cost</b> &mdash; cost per unit repaired</li>
+<li><b>when to use it</b> &mdash; Use when the question asks for the expense, or for "the amount to record in the year of sale".</li>
+</ul>
+<div class="formula">Year-end warranty liability = Warranty expense - Cost of claims honored during the year</div>
+<ul class="sym">
+<li><b>Cost of claims honored</b> &mdash; the actual repair cost already incurred and charged against the liability</li>
+<li><b>when to use it</b> &mdash; Use when the question asks what appears on the statement of financial position at year end. The unadjusted expense is always offered as a wrong option.</li>
+</ul>
+<div class="formula">Working capital = Current assets - Current liabilities</div>
+<ul class="sym">
+<li><b>Current assets</b> &mdash; cash, receivables, inventory, prepaids - nothing long-term</li>
+<li><b>Current liabilities</b> &mdash; due within one year</li>
+<li><b>when to use it</b> &mdash; Use for an absolute cushion in currency units. A negative result is written in brackets.</li>
+</ul>
+<div class="formula">Current ratio = Current assets / Current liabilities</div>
+<ul class="sym">
+<li><b>Result</b> &mdash; expressed as a ratio, e.g. 0.90 : 1</li>
+<li><b>when to use it</b> &mdash; Use for relative liquidity. Long-term assets and non-current liabilities are never used in either measure.</li>
+</ul>
+</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Worked example &mdash; every step shown</span><p class="term">Warranty expense and the year-end liability</p><p style="font-size:14.8px;line-height:1.85;margin:0">Dammam Electronics sells <b>9,000 units</b> during 2025. It expects <b>4%</b> to be defective, with repairs averaging <b>&euro;65</b> per unit. During 2025 it honors warranty claims on 210 units at a total cost of <b>&euro;13,650</b>.</p>
+<div class="work"><h4>Working</h4><ol>
+<li><b>Expected defective units.</b> 9,000 x 4% = <b>360 units</b>.</li>
+<li><b>Warranty expense for 2025.</b> 360 x &euro;65 = <b>&euro;23,400</b>. This is recorded in the year of the sale, matched against the sales revenue, and classified as a selling expense.</li>
+<li><b>Claims honored during 2025.</b> &euro;13,650, charged against the liability as the repairs are done.</li>
+<li><b>Year-end warranty liability.</b> 23,400 - 13,650 = <b>&euro;9,750</b>, reported as a current liability at 31 December 2025.</li>
+</ol>
+<table class="jrnl"><thead><tr><th>Date</th><th>Account titles</th><th style="text-align:right">Debit</th><th style="text-align:right">Credit</th></tr></thead><tbody>
+<tr><td>During 2025</td><td>Warranty Liability</td><td class="num">13,650</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Cash / Inventory / Wages Payable</td><td class="num"></td><td class="num">13,650</td></tr>
+<tr><td>31 Dec 2025</td><td>Warranty Expense</td><td class="num">23,400</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Warranty Liability</td><td class="num"></td><td class="num">23,400</td></tr>
+</tbody></table>
+<div class="ans">Warranty expense &euro;23,400 | Year-end warranty liability &euro;9,750</div></div>
+<p style="margin:12px 0 0;font-size:14.2px;line-height:1.85;color:var(--txt)">Both &euro;23,400 and &euro;9,750 are correct answers - to <b>different</b> questions. Underline the words "expense" or "liability" in the question before you start calculating.</p></div>
+<div class="trap-box"><small class="warn">EXAM TRAPS IN THIS CHAPTER</small><ul>
+<li>Withheld taxes are a <b>liability, not an expense</b>. The "expense of the company" option is the standard trap.</li>
+<li>On current maturities, <b>no adjusting entry</b> is required - only reclassification on the statement.</li>
+<li>Read the warranty question twice: <b>expense</b> for the year and year-end <b>liability</b> are different numbers, and both appear among the options.</li>
+<li>Working capital and the current ratio ignore <b>long-term assets and non-current liabilities</b>, which are always supplied in the question to distract you.</li>
+<li>A provision needs <b>probable</b>, not "reasonably possible" and not "remote".</li>
+<li>Warranty expense is a <b>selling expense</b>, not an administrative expense.</li>
+</ul></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Practice &mdash; 5 questions</span><p style="font-size:14.2px;color:var(--muted);margin:0 0 4px">Every question below is taken from your professor's own practice file, and every key was re-checked by calculation.</p></div>
+<div class="q" id="q10_2" data-qid="10.2" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q7 &nbsp;&middot;&nbsp; 10.2</span>
+<span class="q-tag">LO 1 - Payroll deductions - Medium</span>
+</div>
+<p class="q-stem">Social Security taxes withheld from employees' pay that the company has not yet sent to the government are</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>an expense of the company.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>a current liability of the company.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>a non-current liability of the company.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>a reduction of the company's revenue.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; The company is holding money that belongs to the government and must remit it within a short time.</span>
+<div class="steps">Withheld amounts are part of the employees&#x27; GROSS pay, not an extra cost to the employer.<br>Held for the government + due shortly = current liability (Social Security Taxes Payable)</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) an expense</b> is the main trap. The whole gross wage is already the company's expense; the withholding just splits how it is paid out.</li>
+<li><b>c) non-current</b> fails on timing - remittance is due within weeks, not years.</li>
+<li><b>d) a reduction of revenue</b> confuses a liability with a contra-revenue account.</li>
+</ul></div></div>
+<div class="q" id="q10_5" data-qid="10.5" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q8 &nbsp;&middot;&nbsp; 10.5</span>
+<span class="q-tag">LO 1 - Current maturities - Medium</span>
+</div>
+<p class="q-stem">On January 1, 2025, Jubail Builders signed a &euro;600,000, five-year note payable. &euro;120,000 of the principal is due each January 1, starting January 1, 2026. On the December 31, 2025 statement of financial position, the note is reported as</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;600,000 non-current liability.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;120,000 current liability and &euro;480,000 non-current liability.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;600,000 current liability.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>&euro;480,000 current liability and &euro;120,000 non-current liability.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; Split the debt by when each part falls due. Only the instalment due within twelve months is current.</span>
+<div class="steps">Due January 1, 2026 (within one year) = &amp;euro;120,000 -&gt; current<br>Remaining principal = 600,000 - 120,000 = &amp;euro;480,000 -&gt; non-current<br>No adjusting entry is needed; the split is made when the statement is prepared.</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>d)</b> reverses the two amounts - the most frequent slip on this question.</li>
+<li><b>a)</b> treats the whole note as non-current and ignores the instalment due in twelve months.</li>
+<li><b>c)</b> treats the whole note as current, which would only be right if all &euro;600,000 were due in 2026.</li>
+</ul></div></div>
+<div class="q" id="q10_7" data-qid="10.7" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q9 &nbsp;&middot;&nbsp; 10.7</span>
+<span class="q-tag">LO 2 - Provisions - Easy</span>
+</div>
+<p class="q-stem">A provision is recorded when the likelihood of occurrence is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>remote.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>reasonably possible.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>probable.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>nil or zero.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; Two conditions must both hold: the outflow is probable AND the amount can be reliably estimated.</span>
+<div class="steps">remote -&gt; no disclosure needed<br>reasonably possible -&gt; disclose in a note only<br>probable + reliably estimable -&gt; RECORD a provision</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) reasonably possible</b> is the near-miss. That level only earns a note disclosure, not a recorded liability.</li>
+<li><b>a) remote</b> and <b>d) nil</b> require nothing at all.</li>
+<li>Remember that a provision has <b>more</b> uncertainty about timing or amount than an ordinary liability, not less.</li>
+</ul></div></div>
+<div class="q" id="q10_12" data-qid="10.12" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q10 &nbsp;&middot;&nbsp; 10.12</span>
+<span class="q-tag">LO 2 - Warranty liability - Medium</span>
+</div>
+<p class="q-stem">Lulzbot.com sells 6,000 units of its product for &euro;500 each. The selling price includes a one-year warranty on parts. It is expected that 3% of the units will be defective and that repair costs will average &euro;50 per unit. In the year of the sale, warranty contracts are honored on 120 units for a total cost of &euro;6,000. What warranty liability should Lulzbot.com report on its December 31 statement of financial position?</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;9,000</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;6,000</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;3,000</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>&euro;45,000</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; Compute the full-year expense first, then subtract the claims already settled during the year. What is left is the liability.</span>
+<div class="steps">Expected defective units = 6,000 x 3% = 180 units<br>Warranty expense = 180 x &amp;euro;50 = &amp;euro;9,000<br>Claims honored during the year = &amp;euro;6,000<br>Year-end liability = 9,000 - 6,000 = &amp;euro;3,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) &euro;9,000</b> is the warranty <b>expense</b> for the year, not the year-end liability. Both numbers are correct answers to different questions - read which one is asked.</li>
+<li><b>b) &euro;6,000</b> is just the cost of the claims already honored.</li>
+<li><b>d) &euro;45,000</b> comes from using the &euro;500 selling price somewhere in the calculation. The selling price never enters a warranty computation.</li>
+</ul></div></div>
+<div class="q" id="q10_18" data-qid="10.18" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q11 &nbsp;&middot;&nbsp; 10.18</span>
+<span class="q-tag">LO 2 - Working capital and current ratio - Hard</span>
+</div>
+<p class="q-stem">Monkee Company has current assets of &euro;45,000, current liabilities of &euro;50,000, long-term assets of &euro;90,000, and non-current liabilities of &euro;40,000. Monkee's working capital and current ratio are</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;45,000 and .90:1.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;5,000 and 1.50:1.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;5,000 and .90:1.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>(&euro;5,000) and .90:1.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; Both measures use only the current figures, and current liabilities exceed current assets, so working capital is negative.</span>
+<div class="steps">Working capital = 45,000 - 50,000 = (&amp;euro;5,000)<br>Current ratio = 45,000 / 50,000 = 0.90 : 1<br>The &amp;euro;90,000 long-term assets and &amp;euro;40,000 non-current liabilities are not used.</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>c) &euro;5,000 and .90:1</b> gets the ratio right but drops the brackets. A negative working capital must be shown as negative.</li>
+<li><b>b) 1.50:1</b> brings the long-term items in: (45,000 + 90,000) / (50,000 + 40,000) = 1.50. Neither measure ever uses them.</li>
+<li><b>a)</b> uses current assets alone as working capital.</li>
+</ul></div></div>
+</section><section class="sec" id="ch11">
+<div class="sec-head">
+<div class="sec-num">11</div>
+<div class="sec-t">
+<span class="en">Chapter 11 &nbsp;&middot;&nbsp; about 9 minutes</span>
+<h2>Long-Term Liabilities: Bonds</h2>
+<span class="sub">LO 1-2 - bonds, issuing bonds, interest, redemption before maturity; LO 4 - advantages of bonds and the effect on earnings</span>
+</div></div>
+<div class="zero"><span class="zero-label">EXPLAINED FROM ZERO</span>
+<p>A <b>bond</b> is a loan cut into small pieces so that many investors can each lend a part. The company promises two things: to pay <b>interest</b> each period, and to repay the <b>face value</b> at maturity.</p>
+<p>There are two interest rates, and confusing them is why students lose marks here. The <b>contractual rate</b> (also called the stated rate) is printed on the bond. It is always an annual rate, and it decides <b>only one thing</b>: the cash interest you pay, which is always face value x contractual rate. The <b>market rate</b> is the rate investors currently demand. It decides <b>the price they are willing to pay</b>.</p>
+<p>So if your bond pays 6% and investors can get 5% elsewhere, your bond is generous - they will pay <b>more</b> than face value, a <b>premium</b>. If your bond pays 6% and investors demand 8%, your bond is stingy - they will pay <b>less</b>, a <b>discount</b>. That single comparison answers a large group of questions.</p>
+<p>Prices are quoted as a <b>percentage of face value</b>. "Issued at 103" means 103% of face. "At 96" means 96%. A 1,000 bond at 97.25 sells for 972.50.</p>
+<p>At the end, you may buy the bonds back early. Compare the <b>price you pay</b> with the bonds' <b>carrying value</b> on your books. Pay more than carrying value and you take a loss; pay less and you record a gain. Same logic as selling a truck.</p>
+</div>
+<div class="viz"><div class="viz-head"><span class="badge">Diagram</span><h3>The rate comparison decides everything about the price</h3></div><div class="viz-body">
+<svg viewBox="0 0 920 268" role="img" aria-label="Contractual rate versus market rate decides discount or premium">
+  <rect x="248" y="14" width="424" height="56" rx="12" fill="var(--panel-alt)" stroke="var(--line-2)" stroke-width="1.5"/>
+  <text x="460" y="38" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--txt)">Compare the two rates at the issue date</text>
+  <text x="460" y="59" text-anchor="middle" font-size="11.5" fill="var(--muted)">contractual (on the bond)   vs   market (what investors demand)</text>
+  <path d="M248 48 L200 48 L200 100" fill="none" stroke="var(--rose)" stroke-width="2"/>
+  <path d="M460 70 L460 100" fill="none" stroke="var(--line-2)" stroke-width="2"/>
+  <path d="M672 48 L720 48 L720 100" fill="none" stroke="var(--emerald)" stroke-width="2"/>
+  <rect x="24" y="104" width="352" height="78" rx="12" fill="var(--warn-bg)" stroke="var(--rose)" stroke-width="1.5"/>
+  <text x="200" y="130" text-anchor="middle" font-size="14" font-weight="800" fill="var(--rose)">contractual &lt; market</text>
+  <text x="200" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">DISCOUNT - sells below face</text>
+  <text x="200" y="172" text-anchor="middle" font-size="12" fill="var(--muted)">the bond is stingy, so investors pay less</text>
+  <rect x="390" y="104" width="140" height="78" rx="12" fill="var(--def-bg)" stroke="var(--indigo)" stroke-width="1.5"/>
+  <text x="460" y="134" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--indigo)">rates equal</text>
+  <text x="460" y="158" text-anchor="middle" font-size="13" font-weight="800" fill="var(--txt)">AT FACE</text>
+  <text x="460" y="175" text-anchor="middle" font-size="11.5" fill="var(--muted)">priced at 100</text>
+  <rect x="544" y="104" width="352" height="78" rx="12" fill="var(--good-bg)" stroke="var(--emerald)" stroke-width="1.5"/>
+  <text x="720" y="130" text-anchor="middle" font-size="14" font-weight="800" fill="var(--emerald)">contractual &gt; market</text>
+  <text x="720" y="154" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">PREMIUM - sells above face</text>
+  <text x="720" y="172" text-anchor="middle" font-size="12" fill="var(--muted)">the bond is generous, so investors pay more</text>
+  <rect x="24" y="200" width="352" height="54" rx="10" fill="var(--panel)" stroke="var(--rose)" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="200" y="222" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--txt)">Total cost of borrowing</text>
+  <text x="200" y="243" text-anchor="middle" font-size="13" font-weight="800" fill="var(--rose)">interest paid  +  discount</text>
+  <rect x="544" y="200" width="352" height="54" rx="10" fill="var(--panel)" stroke="var(--emerald)" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="720" y="222" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--txt)">Total cost of borrowing</text>
+  <text x="720" y="243" text-anchor="middle" font-size="13" font-weight="800" fill="var(--emerald)">interest paid  -  premium</text>
+</svg></div></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Bond vocabulary</p><ul><li><b>Secured bonds</b> - specific assets are pledged as collateral.</li><li><b>Unsecured (debenture) bonds</b> - backed only by the issuer's general credit.</li><li><b>Convertible bonds</b> - the holder may convert them into ordinary shares.</li><li><b>Callable bonds</b> - the issuer may redeem them before maturity.</li><li><b>Bond indenture</b> - the legal document setting out bondholders' rights and the issuer's obligations.</li><li><b>Face value</b> - the principal repaid at maturity; the base for cash interest.</li><li><b>Contractual (stated) rate</b> - printed on the bond, always annual, fixes the cash interest.</li><li><b>Market rate</b> - what investors demand for lending; fixes the price.</li></ul></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">The market price of a bond</p>A bond's market price is the <b>present value of the cash it will pay</b> - the face value at maturity plus the interest payments - discounted at the <b>market rate</b>.<br>So the price depends on three things: the <b>amounts</b>, their <b>timing</b>, and the <b>market rate</b>. It does <span class='kw r'>not</span> depend on when a particular investor chooses to sell.<br>Bond prices move <b>opposite</b> to the market rate: when the market rate falls, bond prices rise.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Discount or premium</p>Compare the two rates at the issue date:<ul><li>Contractual rate <b>below</b> market rate -&gt; investors pay <b>less</b> than face -&gt; <span class='kw r'>discount</span>.</li><li>Contractual rate <b>above</b> market rate -&gt; investors pay <b>more</b> than face -&gt; <span class='kw g'>premium</span>.</li><li>Rates equal -&gt; issued <b>at face value</b>.</li></ul>On the issue date the bonds are recorded at the <b>cash received</b>, which is their market price. Debit Cash and credit Bonds Payable for that amount.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Total cost of borrowing</p>Cash interest alone is not the whole cost.<ul><li>A <b>discount</b> is <b>repaid at maturity but was never received</b> at issue, so it <span class='kw r'>adds</span> to the cost of borrowing.</li><li>A <b>premium</b> is <b>received at issue but is not repaid</b>, so it <span class='kw g'>reduces</span> the cost of borrowing.</li></ul>Note that the cash interest paid each period is face value x contractual rate <b>whatever the issue price was</b>.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Redeeming bonds before maturity</p>Compare the <b>redemption price</b> with the <b>carrying value</b> of the bonds on the redemption date.<ul><li>Price &gt; carrying value -&gt; <span class='kw r'>Loss on Bond Redemption</span> (a debit).</li><li>Price &lt; carrying value -&gt; <span class='kw g'>Gain on Bond Redemption</span> (a credit).</li></ul>In the entry, <b>Bonds Payable is debited at its carrying value</b>, Cash is credited at the price paid, and the difference is the gain or loss.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Debt versus equity financing</p>Advantages of issuing <b>bonds</b> instead of shares: shareholder control is not diluted, interest is tax deductible, and earnings per share may <b>increase</b>. Lower EPS is <span class='kw r'>not</span> an advantage.<br>The main disadvantage: <b>interest must be paid every period whether or not the company earns income</b>, and the principal must be repaid at maturity.<br>Issuing <b>more shares</b> spreads net income over more shares, so EPS may fall.</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Formulas you must be able to write from memory</span>
+<div class="formula">Issue proceeds = Face value x Quoted price %</div>
+<ul class="sym">
+<li><b>Quoted price %</b> &mdash; 103 means 1.03; 96 means 0.96; 102 1/8 means 1.02125</li>
+<li><b>Face value</b> &mdash; number of bonds x face value per bond</li>
+<li><b>when to use it</b> &mdash; Use for every "the entry to record the issuance will show..." question. Both Cash and Bonds Payable are recorded at this amount.</li>
+</ul>
+<div class="formula">Annual cash interest = Face value x Contractual rate</div>
+<ul class="sym">
+<li><b>Contractual rate</b> &mdash; always the annual rate; halve it for semiannual payments</li>
+<li><b>Face value</b> &mdash; never the issue price</li>
+<li><b>when to use it</b> &mdash; Use for every interest payment and accrual. The issue price never changes the cash interest.</li>
+</ul>
+<div class="formula">Total cost of borrowing = Total interest paid + Discount    (or  - Premium)</div>
+<ul class="sym">
+<li><b>Total interest paid</b> &mdash; face x contractual rate x number of periods</li>
+<li><b>Discount</b> &mdash; face value - issue proceeds</li>
+<li><b>Premium</b> &mdash; issue proceeds - face value</li>
+<li><b>when to use it</b> &mdash; Use when asked for the total cost over the life of the bonds. Getting the sign wrong is the classic error: discount adds, premium subtracts.</li>
+</ul>
+<div class="formula">Gain or loss on redemption = Carrying value - Redemption price</div>
+<ul class="sym">
+<li><b>Carrying value</b> &mdash; the balance of Bonds Payable on the redemption date</li>
+<li><b>Redemption price</b> &mdash; face value x call price %</li>
+<li><b>when to use it</b> &mdash; Use for any early retirement. A positive result is a gain, a negative result is a loss.</li>
+</ul>
+<div class="formula">Earnings per share = (Income before interest and taxes - Interest) x (1 - Tax rate) / Shares outstanding</div>
+<ul class="sym">
+<li><b>Interest</b> &mdash; zero under a share-issue plan; face x rate under a bond plan</li>
+<li><b>Shares outstanding</b> &mdash; existing shares plus any new shares issued under that plan</li>
+<li><b>when to use it</b> &mdash; Use for "shares or bonds" comparisons. Under the bond plan the share count does not change; under the share plan it does.</li>
+</ul>
+</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Worked example &mdash; every step shown</span><p class="term">A bond from issue to early redemption</p><p style="font-size:14.8px;line-height:1.85;margin:0">On 1 January 2025 Hofuf Industries issues <b>&euro;800,000</b> of five-year, <b>6%</b> bonds at <b>97</b>. Interest is paid annually each 31 December. On 1 January 2028, just after an interest payment, the company redeems the whole issue at <b>101</b>, when the carrying value is <b>&euro;788,000</b>.</p>
+<div class="work"><h4>Working</h4><ol>
+<li><b>Issue proceeds.</b> 800,000 x 97% = <b>&euro;776,000</b>. The quoted 97 is a percentage of face value. Both Cash and Bonds Payable are recorded at this figure.</li>
+<li><b>Discount.</b> 800,000 - 776,000 = <b>&euro;24,000</b>. The company received 776,000 but must repay 800,000 at maturity.</li>
+<li><b>Annual cash interest.</b> 800,000 x 6% = <b>&euro;48,000</b>. Note that this uses the <b>face value</b>, not the 776,000 actually received.</li>
+<li><b>Total interest over five years.</b> 48,000 x 5 = <b>&euro;240,000</b>.</li>
+<li><b>Total cost of borrowing.</b> 240,000 interest + 24,000 discount = <b>&euro;264,000</b>. A discount <b>adds</b>, because it is repaid at maturity although it was never received.</li>
+<li><b>Redemption price.</b> 800,000 x 101% = <b>&euro;808,000</b>.</li>
+<li><b>Gain or loss on redemption.</b> Carrying value 788,000 - price 808,000 = <b>&euro;20,000 loss</b>. The company paid more than the bonds were carried at, so it is a loss and it is debited.</li>
+</ol>
+<table class="jrnl"><thead><tr><th>Date</th><th>Account titles</th><th style="text-align:right">Debit</th><th style="text-align:right">Credit</th></tr></thead><tbody>
+<tr><td>1 Jan 2025</td><td>Cash</td><td class="num">776,000</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Bonds Payable</td><td class="num"></td><td class="num">776,000</td></tr>
+<tr><td>31 Dec 2025</td><td>Interest Expense</td><td class="num">48,000</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Cash</td><td class="num"></td><td class="num">48,000</td></tr>
+<tr><td>1 Jan 2028</td><td>Bonds Payable</td><td class="num">788,000</td><td class="num"></td></tr>
+<tr><td></td><td>Loss on Bond Redemption</td><td class="num">20,000</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Cash</td><td class="num"></td><td class="num">808,000</td></tr>
+</tbody></table>
+<div class="ans">Proceeds &euro;776,000 | Discount &euro;24,000 | Total cost of borrowing &euro;264,000 | Loss on redemption &euro;20,000</div></div>
+<p style="margin:12px 0 0;font-size:14.2px;line-height:1.85;color:var(--txt)">In the redemption entry, <b>Bonds Payable is debited at its carrying value of &euro;788,000</b> - not at the &euro;800,000 face value and not at the &euro;808,000 paid. The difference is what creates the loss.</p></div>
+<div class="lab"><small>MINI LAB</small><h3>Bond issue and redemption calculator</h3>
+<div class="lab-grid">
+  <div><label for="l11-face">Face value</label><input id="l11-face" type="number" value="800000"></div>
+  <div><label for="l11-price">Issue price (as %)</label><input id="l11-price" type="number" value="97" step="0.125"></div>
+  <div><label for="l11-rate">Contractual rate (%)</label><input id="l11-rate" type="number" value="6" step="0.25"></div>
+  <div><label for="l11-yrs">Years to maturity</label><input id="l11-yrs" type="number" value="5"></div>
+  <div><label for="l11-call">Redemption price (as %)</label><input id="l11-call" type="number" value="101" step="0.125"></div>
+  <div><label for="l11-cv">Carrying value at redemption</label><input id="l11-cv" type="number" value="788000"></div>
+</div>
+<div class="lab-out" id="l11-out"></div>
+</div>
+<div class="trap-box"><small class="warn">EXAM TRAPS IN THIS CHAPTER</small><ul>
+<li><b>Cash interest uses face value, never the issue price.</b> A bond issued at 103 still pays interest on 100%.</li>
+<li><b>Discount adds to, premium subtracts from, the total cost of borrowing.</b> Both signs are offered as options.</li>
+<li>A quoted price is a <b>percentage</b>: 102 1/8 is 1.02125, not 102 currency units.</li>
+<li>In a redemption entry, <b>Bonds Payable is debited at carrying value</b>, not at face value and not at the redemption price.</li>
+<li>The contractual rate is <b>always annual</b> even when interest is paid semiannually - halve it for the period, never double it.</li>
+<li>A bond's price depends on the market rate at issue, <b>not on when an investor sells</b>.</li>
+<li>In an EPS comparison, remember the <b>tax shield</b>: interest is deducted before tax, so multiply the after-interest figure by (1 - tax rate).</li>
+</ul></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Practice &mdash; 6 questions</span><p style="font-size:14.2px;color:var(--muted);margin:0 0 4px">Every question below is taken from your professor's own practice file, and every key was re-checked by calculation.</p></div>
+<div class="q" id="q11_11" data-qid="11.11" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q12 &nbsp;&middot;&nbsp; 11.11</span>
+<span class="q-tag">LO 2 - Discount or premium - Easy</span>
+</div>
+<p class="q-stem">If the market interest rate is 5%, a &euro;10,000, 6%, 10-year bond that pays interest annually would sell at an amount</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>less than face value.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>equal to face value.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>greater than face value.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>that cannot be determined.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; The bond pays more than investors currently demand, so it is attractive and they will bid its price above face value.</span>
+<div class="steps">Contractual rate 6% &gt; market rate 5%<br>-&gt; the bond is generous -&gt; investors pay MORE -&gt; PREMIUM (above face value)</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) less than face value</b> is the answer if the rates were the other way round (contractual below market = discount).</li>
+<li><b>b) equal to face value</b> would need the two rates to be the same.</li>
+<li><b>d) cannot be determined</b> - the two rates are all you need for the direction of the price.</li>
+</ul></div></div>
+<div class="q" id="q11_14" data-qid="11.14" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q13 &nbsp;&middot;&nbsp; 11.14</span>
+<span class="q-tag">LO 2 - Issuing bonds - Medium</span>
+</div>
+<p class="q-stem">Bonny Corporation issues 5,000, 10-year, 8%, &euro;1,000 bonds dated January 1, 2024, at 103. The journal entry to record the issuance will show a</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>debit to Cash of &euro;5,000,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>credit to Bonds Payable for &euro;5,150,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>credit to Bonds Payable for &euro;5,030,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>credit to Cash for &euro;5,150,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; A quoted price is a percentage of face value, and on the issue date both Cash and Bonds Payable are recorded at the cash received.</span>
+<div class="steps">Face value = 5,000 bonds x &amp;euro;1,000 = &amp;euro;5,000,000<br>Proceeds = 5,000,000 x 103% = &amp;euro;5,150,000<br>Debit Cash 5,150,000 / Credit Bonds Payable 5,150,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) debit Cash &euro;5,000,000</b> uses face value and ignores the premium actually received.</li>
+<li><b>c) &euro;5,030,000</b> treats "103" as 3,000 extra per issue rather than 3% of face.</li>
+<li><b>d) credit to Cash</b> has the direction backwards - cash is coming in, so Cash is debited.</li>
+</ul></div></div>
+<div class="q" id="q11_15" data-qid="11.15" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q14 &nbsp;&middot;&nbsp; 11.15</span>
+<span class="q-tag">LO 2 - Total cost of borrowing (discount) - Medium</span>
+</div>
+<p class="q-stem">On January 1, 2025, Hail Ltd. issued &euro;500,000 of five-year, 8% bonds at 96. Interest is paid annually. The total cost of borrowing over the life of the bonds is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;200,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;220,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;180,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>&euro;20,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; A discount is repaid at maturity although it was never received at issue, so it adds to the cost of borrowing.</span>
+<div class="steps">Interest paid = 500,000 x 8% x 5 years = &amp;euro;200,000<br>Discount = 500,000 - (500,000 x 96%) = 500,000 - 480,000 = &amp;euro;20,000<br>Total cost = 200,000 + 20,000 = &amp;euro;220,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) &euro;200,000</b> is the cash interest only and ignores the discount entirely.</li>
+<li><b>c) &euro;180,000</b> <b>subtracts</b> the discount. That is the rule for a premium, not a discount - this is the sign trap.</li>
+<li><b>d) &euro;20,000</b> is the discount on its own.</li>
+</ul></div></div>
+<div class="q" id="q11_19" data-qid="11.19" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q15 &nbsp;&middot;&nbsp; 11.19</span>
+<span class="q-tag">LO 2 - Total cost of borrowing (premium) - Medium</span>
+</div>
+<p class="q-stem">On January 1, 2025, Hail Ltd. issued &euro;500,000 of five-year, 8% bonds at 103. Interest is paid annually. The total cost of borrowing over the life of the bonds is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;200,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;215,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;185,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>&euro;15,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; A premium is received at issue and is not repaid, so it reduces the cost of borrowing. Compare this directly with the previous question.</span>
+<div class="steps">Interest paid = 500,000 x 8% x 5 years = &amp;euro;200,000<br>Premium = (500,000 x 103%) - 500,000 = 515,000 - 500,000 = &amp;euro;15,000<br>Total cost = 200,000 - 15,000 = &amp;euro;185,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) &euro;215,000</b> adds the premium instead of subtracting it - the mirror image of the discount trap.</li>
+<li><b>a) &euro;200,000</b> ignores the premium.</li>
+<li><b>d) &euro;15,000</b> is the premium alone.</li>
+<li>Memory hook: <b>discount adds, premium subtracts</b>. Money you never received but must repay costs you more; money you received and need not repay costs you less.</li>
+</ul></div></div>
+<div class="q" id="q11_21" data-qid="11.21" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q16 &nbsp;&middot;&nbsp; 11.21</span>
+<span class="q-tag">LO 2 - Redeeming bonds early - Medium</span>
+</div>
+<p class="q-stem">Belle Corporation retires its bonds at 105 on January 1, following the payment of annual interest. The face value of the bonds is &euro;600,000. The carrying value of the bonds at the redemption date is &euro;621,500. The entry to record the redemption will include a</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>credit of &euro;21,500 to Loss on Bond Redemption.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>debit of &euro;30,000 to Bonds Payable.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>credit of &euro;8,500 to Gain on Bond Redemption.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>debit of &euro;621,500 to Bonds Payable.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; Bonds Payable is always removed at its carrying value. The difference between that and the cash paid is the gain or loss.</span>
+<div class="steps">Redemption price = 600,000 x 105% = &amp;euro;630,000<br>Carrying value = &amp;euro;621,500<br>Loss = 630,000 - 621,500 = &amp;euro;8,500 (price paid exceeds carrying value)<br>Entry: Bonds Payable 621,500 Dr | Loss on Bond Redemption 8,500 Dr | Cash 630,000 Cr</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>c) credit of &euro;8,500 to Gain</b> has the right number but the wrong account and the wrong side. Paying MORE than carrying value is a loss, and a loss is a debit.</li>
+<li><b>a)</b> uses the premium (621,500 - 600,000) rather than the difference from the redemption price, and credits a loss.</li>
+<li><b>b)</b> debits Bonds Payable for &euro;30,000, which is the premium on the redemption price rather than the carrying value being removed.</li>
+</ul></div></div>
+<div class="q" id="q11_30" data-qid="11.30" data-ans="a">
+<div class="q-top">
+<span class="q-id">Q17 &nbsp;&middot;&nbsp; 11.30</span>
+<span class="q-tag">LO 4 - Debt vs equity and EPS - Hard</span>
+</div>
+<p class="q-stem">Tabuk Motors needs &euro;4,000,000. Plan A: issue 100,000 ordinary shares at &euro;40. Plan B: issue &euro;4,000,000 of 6% bonds at face value. Income before interest and taxes will be &euro;1,000,000, the tax rate is 20%, and 300,000 ordinary shares are outstanding before the new financing. Earnings per share under Plan A and Plan B are</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>&euro;2.00 and &euro;2.03.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>&euro;2.67 and &euro;2.03.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>&euro;2.00 and &euro;2.67.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>&euro;2.50 and &euro;2.53.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: a) &nbsp;&middot;&nbsp; Under the share plan the share count rises; under the bond plan interest is deducted before tax but the share count stays the same.</span>
+<div class="steps">PLAN A (shares):<br>  No interest. Net income = 1,000,000 x 80% = &amp;euro;800,000<br>  Shares = 300,000 + 100,000 = 400,000<br>  EPS = 800,000 / 400,000 = &amp;euro;2.00<br><br>PLAN B (bonds):<br>  Interest = 4,000,000 x 6% = &amp;euro;240,000<br>  Income before tax = 1,000,000 - 240,000 = &amp;euro;760,000<br>  Net income = 760,000 x 80% = &amp;euro;608,000<br>  Shares = 300,000 (unchanged)<br>  EPS = 608,000 / 300,000 = &amp;euro;2.03</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) &euro;2.67</b> for Plan A forgets to add the 100,000 new shares: 800,000 / 300,000 = 2.67.</li>
+<li><b>c)</b> gives Plan B the un-levered income, forgetting the &euro;240,000 of interest.</li>
+<li>This question is the whole LO 4 point in one number: <b>debt gives the higher EPS here</b>, because interest is tax-deductible and no new shares dilute the earnings.</li>
+</ul></div></div>
+</section><section class="sec" id="ch12">
+<div class="sec-head">
+<div class="sec-num">12</div>
+<div class="sec-t">
+<span class="en">Chapter 12 &nbsp;&middot;&nbsp; about 9 minutes</span>
+<h2>Corporations: Organization and Share Transactions</h2>
+<span class="sub">LO 1-2 - the corporate form; issuing ordinary and preference shares; treasury shares</span>
+</div></div>
+<div class="zero"><span class="zero-label">EXPLAINED FROM ZERO</span>
+<p>A <b>corporation</b> is a separate legal entity. That one fact produces every advantage and disadvantage in LO 1. Because the company is separate, its owners are <b>not personally liable</b> - a shareholder can lose only what she invested, and creditors can claim corporate assets only. Because it is separate, it is also <b>taxed separately and regulated by government</b>, which is the main disadvantage.</p>
+<p>Three share counts matter, and they are always asked together. <b>Authorized</b> is the maximum the charter allows - and because nothing has happened yet, <span class='kw r'>no journal entry is made for authorization</span>. <b>Issued</b> is how many have actually been sold. <b>Outstanding</b> is how many are still in investors' hands, so outstanding = issued minus treasury shares.</p>
+<p>Now the mechanics of issuing. <b>Par value</b> is a legal amount fixed in the charter; it has nothing to do with market value. When you sell a share above par, the cost is split in two: the <b>par portion</b> goes to Share Capital-Ordinary, and <b>everything above par</b> goes to Share Premium-Ordinary. That one split is the single most tested entry in the chapter. No-par shares with a <b>stated value</b> work exactly the same way, with the stated value playing the role of par.</p>
+<p>Finally, <b>treasury shares</b>: the company buying back its own shares. Record them <b>at cost</b> in a contra-equity account, which <b>reduces total equity</b>. If you later resell them above cost, the excess is credited to <b>Share Premium-Treasury</b>. A company can never report a gain on trading in its own shares.</p>
+</div>
+<div class="viz"><div class="viz-head"><span class="badge">Diagram</span><h3>Authorized, issued, outstanding - and where treasury shares sit</h3></div><div class="viz-body">
+<svg viewBox="0 0 920 248" role="img" aria-label="Authorized, issued, outstanding and treasury shares">
+  <text x="20" y="26" font-size="12" font-weight="800" fill="var(--indigo)">THE THREE SHARE COUNTS</text>
+  <rect x="20" y="40" width="860" height="44" rx="10" fill="var(--panel-alt)" stroke="var(--line-2)" stroke-width="1.5"/>
+  <text x="34" y="67" font-size="13.5" font-weight="800" fill="var(--txt)">AUTHORIZED - the charter maximum</text>
+  <text x="866" y="67" text-anchor="end" font-size="12.5" font-weight="800" fill="var(--rose)">no journal entry ever</text>
+  <rect x="20" y="94" width="600" height="44" rx="10" fill="var(--def-bg)" stroke="var(--indigo)" stroke-width="1.5"/>
+  <text x="34" y="121" font-size="13.5" font-weight="800" fill="var(--txt)">ISSUED - actually sold to investors</text>
+  <text x="606" y="121" text-anchor="end" font-size="12.5" font-weight="800" fill="var(--indigo)">Share Capital / par</text>
+  <rect x="634" y="94" width="246" height="44" rx="10" fill="var(--panel)" stroke="var(--line-2)" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="757" y="121" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--muted)">authorized but unissued</text>
+  <rect x="20" y="148" width="498" height="44" rx="10" fill="var(--good-bg)" stroke="var(--emerald)" stroke-width="1.5"/>
+  <text x="34" y="175" font-size="13.5" font-weight="800" fill="var(--txt)">OUTSTANDING - votes and gets dividends</text>
+  <rect x="532" y="148" width="88" height="44" rx="10" fill="var(--warn-bg)" stroke="var(--rose)" stroke-width="1.5"/>
+  <text x="576" y="168" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--rose)">TREASURY</text>
+  <text x="576" y="184" text-anchor="middle" font-size="10.5" fill="var(--txt)">at cost</text>
+  <rect x="20" y="204" width="860" height="36" rx="10" fill="var(--formula-bg)" stroke="var(--violet)" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <text x="450" y="228" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--violet)">OUTSTANDING  =  ISSUED  -  TREASURY        (treasury shares are issued but no longer outstanding)</text>
+</svg></div></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Characteristics of a corporation</p><b>Advantages</b>: separate legal existence; <b>limited liability</b> of shareholders; transferable ownership rights; ability to acquire capital easily; continuous life; professional management.<br><b>Disadvantages</b>: <b>government regulation</b>; additional taxes (corporate income tax); separation of ownership and management.<br>Limited liability plus easy transfer of shares is exactly why a corporation can raise capital more easily than other forms. Creditors can reach only corporate assets, not shareholders' personal assets.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Shareholder rights and the share certificate</p>Shareholders have the right to <b>vote</b> in the election of directors and on major actions, to share in earnings through <b>dividends</b>, to keep the same percentage of ownership when new shares are issued (the <b>pre-emptive right</b>), and to share in assets on liquidation.<br>A share certificate shows the shareholder's name, the number of shares, the class of shares and the par value if any. It does <span class='kw r'>not</span> show market value, because that changes daily.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Authorized, issued and outstanding</p><ul><li><b>Authorized</b> - the maximum number the charter permits. <span class='kw r'>No entry is made.</span></li><li><b>Issued</b> - the number actually sold to investors.</li><li><b>Outstanding</b> - issued minus treasury shares; these are the shares that vote and receive dividends.</li><li><b>Authorized but unissued</b> - authorized minus issued.</li></ul>Treasury shares are <b>issued but no longer outstanding</b>. Shares with a value per share set in the charter are par value shares; par is a legal amount (legal capital), not market value, and most jurisdictions do not allow shares to be issued below par.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Issuing shares for cash</p>Split the proceeds in two:<ul><li><b>Share Capital-Ordinary</b> is credited for the <b>par</b> (or stated) value of the shares issued - and only that.</li><li><b>Share Premium-Ordinary</b> is credited for <b>everything received above par</b>.</li><li><b>Cash</b> is debited for the total received.</li></ul>A market value higher than par is <span class='kw r'>never</span> recorded in Share Capital. Net income is closed to <b>Retained Earnings</b> (debit Income Summary, credit Retained Earnings), never to Share Capital.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Shares issued for services or non-cash assets</p>Record at the <b>fair value of what is given up or what is received, whichever is more clearly evident</b>.<ul><li>If the shares are <b>actively traded</b>, their market value is the more reliable measure - use it, not an advertised asking price for the asset.</li><li>Shares issued for incorporation services are debited to <b>Organization Expense</b> at the fair value of the shares when it is known.</li></ul>The split between Share Capital and Share Premium still applies to the total fair value.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Preference shares</p>Same mechanics as ordinary shares, but in their own accounts: <b>Share Capital-Preference</b> for the par value of the preference shares issued, and <b>Share Premium-Preference</b> for the excess.<br>The excess is never credited to Retained Earnings and never to a single undifferentiated "Share Premium" account.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Treasury shares</p>The corporation's own shares that it has reacquired. Under the <b>cost method</b>:<ul><li><b>Purchase</b>: debit <b>Treasury Shares</b> at the <b>cost paid</b>, credit Cash. Total equity falls by that cost; Share Capital and Share Premium do <b>not</b> change. The original issue price is irrelevant.</li><li><b>Treasury Shares is a contra-equity account</b> - not an asset and not an investment.</li><li><b>Resale above cost</b>: the excess over cost is credited to <b>Share Premium-Treasury</b>. Treasury Shares is credited at <b>cost</b>. There are <span class='kw r'>no gains and no revenue</span> on a company's own shares, and nothing is credited to Retained Earnings.</li></ul></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Formulas you must be able to write from memory</span>
+<div class="formula">Share Capital credit = Shares issued x Par (or stated) value per share</div>
+<ul class="sym">
+<li><b>Par / stated value</b> &mdash; from the charter - printed in the question, e.g. "$5 par value"</li>
+<li><b>Shares issued</b> &mdash; the number sold in this transaction</li>
+<li><b>when to use it</b> &mdash; Use for every share-issue entry. This is the only amount that ever reaches Share Capital.</li>
+</ul>
+<div class="formula">Share Premium credit = Total proceeds (or fair value) - Share Capital credit</div>
+<ul class="sym">
+<li><b>Total proceeds</b> &mdash; total cash received, or the fair value used for a non-cash issue</li>
+<li><b>Share Capital credit</b> &mdash; the par amount from the formula above</li>
+<li><b>when to use it</b> &mdash; Use for the second half of every share-issue entry. The option that puts the whole amount in Share Capital is always offered.</li>
+</ul>
+<div class="formula">Shares outstanding = Shares issued - Treasury shares</div>
+<ul class="sym">
+<li><b>Shares issued</b> &mdash; often given indirectly: Share Capital balance / par value per share</li>
+<li><b>Treasury shares</b> &mdash; often given indirectly: Treasury Shares balance / cost per share</li>
+<li><b>when to use it</b> &mdash; Use whenever a question gives you account balances instead of share counts. Divide each balance by its own per-share figure.</li>
+</ul>
+<div class="formula">Share Premium-Treasury = (Resale price per share - Cost per share) x Shares sold</div>
+<ul class="sym">
+<li><b>Cost per share</b> &mdash; total amount originally paid to reacquire, divided by the number of shares reacquired</li>
+<li><b>Resale price per share</b> &mdash; the price in the later sale</li>
+<li><b>when to use it</b> &mdash; Use when treasury shares are resold above cost. Treasury Shares itself is always credited at cost, never at the resale price.</li>
+</ul>
+<div class="formula">Total equity = Share capital + Share premium + Retained earnings - Treasury shares</div>
+<ul class="sym">
+<li><b>Treasury shares</b> &mdash; subtracted, because it is a contra-equity account</li>
+<li><b>when to use it</b> &mdash; Use for "total equity" questions. Buying treasury shares reduces total equity by the full cost paid.</li>
+</ul>
+</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Worked example &mdash; every step shown</span><p class="term">Issue, buy back, resell - and what is left outstanding</p><p style="font-size:14.8px;line-height:1.85;margin:0">Jeddah Marine has 200,000 ordinary shares authorized, par <b>&euro;2</b>. It issues <b>40,000</b> shares at <b>&euro;11</b> cash. Later it reacquires <b>3,000</b> of those shares at <b>&euro;14</b>, then resells <b>1,200</b> of the treasury shares at <b>&euro;19</b>. Retained earnings are &euro;180,000.</p>
+<div class="work"><h4>Working</h4><ol>
+<li><b>Issue - split at par.</b> Share Capital-Ordinary = 40,000 x &euro;2 = <b>&euro;80,000</b>. Share Premium-Ordinary = the rest, 440,000 - 80,000 = <b>&euro;360,000</b>. Cash = 40,000 x &euro;11 = <b>&euro;440,000</b>.</li>
+<li><b>Buy back - at cost.</b> Treasury Shares is debited at the cost paid: 3,000 x &euro;14 = <b>&euro;42,000</b>. Share Capital and Share Premium are untouched; total equity simply falls by &euro;42,000.</li>
+<li><b>Resell above cost.</b> Cash received 1,200 x &euro;19 = &euro;22,800. Treasury Shares is credited at <b>cost</b>: 1,200 x &euro;14 = &euro;16,800. The excess, 1,200 x &euro;5 = <b>&euro;6,000</b>, is credited to <b>Share Premium-Treasury</b> - never to a gain and never to Retained Earnings.</li>
+<li><b>Treasury shares remaining.</b> (3,000 - 1,200) x &euro;14 = <b>&euro;25,200</b>.</li>
+<li><b>Shares outstanding.</b> 40,000 issued - 1,800 still in treasury = <b>38,200 shares</b>.</li>
+<li><b>Total equity.</b> 80,000 + 360,000 + 180,000 + 6,000 - 25,200 = <b>&euro;600,800</b>.</li>
+</ol>
+<table class="jrnl"><thead><tr><th>Date</th><th>Account titles</th><th style="text-align:right">Debit</th><th style="text-align:right">Credit</th></tr></thead><tbody>
+<tr><td>Issue</td><td>Cash</td><td class="num">440,000</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Share Capital-Ordinary</td><td class="num"></td><td class="num">80,000</td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Share Premium-Ordinary</td><td class="num"></td><td class="num">360,000</td></tr>
+<tr><td>Buy back</td><td>Treasury Shares</td><td class="num">42,000</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Cash</td><td class="num"></td><td class="num">42,000</td></tr>
+<tr><td>Resale</td><td>Cash</td><td class="num">22,800</td><td class="num"></td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Treasury Shares</td><td class="num"></td><td class="num">16,800</td></tr>
+<tr><td></td><td class="ind">&nbsp;&nbsp;&nbsp;Share Premium-Treasury</td><td class="num"></td><td class="num">6,000</td></tr>
+</tbody></table>
+<div class="ans">Share Capital &euro;80,000 | Share Premium &euro;360,000 | Share Premium-Treasury &euro;6,000 | Outstanding 38,200 shares | Total equity &euro;600,800</div></div>
+<p style="margin:12px 0 0;font-size:14.2px;line-height:1.85;color:var(--txt)">The authorized figure of 200,000 shares appears nowhere in any entry. It limits what the company may issue, and that is all it does.</p></div>
+<div class="trap-box"><small class="warn">EXAM TRAPS IN THIS CHAPTER</small><ul>
+<li><b>No journal entry is made for authorized shares.</b> An option crediting Share Capital for the authorized amount is wrong.</li>
+<li>Share Capital is credited at <b>par only</b>. The option crediting it for the full proceeds is the most common wrong answer in the chapter.</li>
+<li><b>Market value is never recorded in Share Capital</b>, even when the shares sell far above par.</li>
+<li>For shares issued to buy an asset, use the <b>market value of the actively traded shares</b>, not the asset's advertised or asking price.</li>
+<li><b>Treasury shares are recorded at cost</b>, not at par and not at the original issue price.</li>
+<li>Reselling treasury shares above cost credits <b>Share Premium-Treasury</b> - never a gain, never revenue, never Retained Earnings.</li>
+<li>When a question gives you balances instead of counts, <b>divide by the per-share amounts first</b>: issued = Share Capital / par; treasury = Treasury Shares / cost per share.</li>
+<li>Net income closes to <b>Retained Earnings</b>, never to Share Capital.</li>
+</ul></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Practice &mdash; 6 questions</span><p style="font-size:14.2px;color:var(--muted);margin:0 0 4px">Every question below is taken from your professor's own practice file, and every key was re-checked by calculation.</p></div>
+<div class="q" id="q12_13" data-qid="12.13" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q18 &nbsp;&middot;&nbsp; 12.13</span>
+<span class="q-tag">LO 2 - Issuing par value shares - Medium</span>
+</div>
+<p class="q-stem">If Vickers Company issues 8,000 ordinary shares with a $5 par value for $250,000,</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>Share Capital-Ordinary will be credited for $250,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>Share Premium-Ordinary will be credited for $40,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>Share Premium-Ordinary will be credited for $210,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>Cash will be debited for $210,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; Share Capital takes the par amount only; everything above par goes to Share Premium.</span>
+<div class="steps">Share Capital-Ordinary = 8,000 x $5 par = $40,000<br>Share Premium-Ordinary = 250,000 - 40,000 = $210,000<br>Cash debited = $250,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) Share Capital for $250,000</b> is the single most common wrong answer in this chapter. Share Capital <b>never</b> exceeds par x shares.</li>
+<li><b>b) Share Premium for $40,000</b> swaps the two amounts - $40,000 is the par portion.</li>
+<li><b>d) Cash for $210,000</b> debits only the premium; Cash always takes the full amount received.</li>
+</ul></div></div>
+<div class="q" id="q12_16" data-qid="12.16" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q19 &nbsp;&middot;&nbsp; 12.16</span>
+<span class="q-tag">LO 2 - No-par with a stated value - Medium</span>
+</div>
+<p class="q-stem">Kim, Inc. issued 15,000 ordinary shares with a stated value of &yen;100/share. The total issue of shares sold for &yen;150 per share. The entry to record this transaction would include a</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>debit to Cash for &yen;1,500,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>credit to Share Capital-Ordinary for &yen;1,500,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>debit to Share Premium-Ordinary for &yen;750,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>credit to Share Capital-Ordinary for &yen;2,250,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; A stated value behaves exactly like par: Share Capital takes the stated amount, the excess goes to Share Premium.</span>
+<div class="steps">Share Capital-Ordinary = 15,000 x &amp;yen;100 stated = &amp;yen;1,500,000<br>Share Premium-Ordinary = 15,000 x &amp;yen;50 excess = &amp;yen;750,000<br>Cash = 15,000 x &amp;yen;150 = &amp;yen;2,250,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>d) Share Capital for &yen;2,250,000</b> puts the full proceeds into Share Capital - the same error as the question before.</li>
+<li><b>a) debit Cash for &yen;1,500,000</b> uses the stated value for Cash instead of the price actually received.</li>
+<li><b>c) debit Share Premium</b> has the correct &yen;750,000 but the wrong side - Share Premium is credited on an issue.</li>
+</ul></div></div>
+<div class="q" id="q12_22" data-qid="12.22" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q20 &nbsp;&middot;&nbsp; 12.22</span>
+<span class="q-tag">LO 2 - Shares for a non-cash asset - Medium</span>
+</div>
+<p class="q-stem">Dailey Company is a publicly held corporation whose $1 par value ordinary shares are actively traded at $22 per share. The company issued 3,000 shares to acquire land recently advertised at $82,000. When recording this transaction, Dailey Company will</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>debit Land for $82,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>credit Share Capital-Ordinary for $66,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>debit Land for $66,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>credit Share Premium-Ordinary for $79,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; Use the fair value that is more clearly evident. Actively traded shares have a reliable market price; an advertised asking price for land does not.</span>
+<div class="steps">Fair value of shares = 3,000 x $22 = $66,000  -&gt; Land is debited for $66,000<br>Share Capital-Ordinary = 3,000 x $1 par = $3,000<br>Share Premium-Ordinary = 66,000 - 3,000 = $63,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) Land for $82,000</b> uses the advertised price. An asking price is what a seller hopes for, not evidence of fair value.</li>
+<li><b>b) Share Capital for $66,000</b> ignores the par split - Share Capital gets only $3,000.</li>
+<li><b>d) Share Premium for $79,000</b> subtracts par from the advertised price instead of from the shares' market value.</li>
+</ul></div></div>
+<div class="q" id="q12_25" data-qid="12.25" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q21 &nbsp;&middot;&nbsp; 12.25</span>
+<span class="q-tag">LO 2 - Preference shares - Medium</span>
+</div>
+<p class="q-stem">Cole Corporation issues 15,000 preference shares with a $50 par value for cash at $60 per share. The entry to record the transaction will consist of a debit to Cash for $900,000 and a credit or credits to</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>Share Capital-Preference for $900,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>Share Capital-Preference for $750,000 and Share Premium-Preference for $150,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>Share Capital-Preference for $750,000 and Retained Earnings for $150,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>Share Premium for $900,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; Preference shares follow the same par-plus-premium split as ordinary shares, but in their own named accounts.</span>
+<div class="steps">Cash = 15,000 x $60 = $900,000<br>Share Capital-Preference = 15,000 x $50 par = $750,000<br>Share Premium-Preference = 15,000 x $10 excess = $150,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>c) Retained Earnings for $150,000</b> is the trap. Issuing shares is a capital transaction - it never touches Retained Earnings, which only holds accumulated profits and losses.</li>
+<li><b>a)</b> puts the whole amount in Share Capital and ignores par.</li>
+<li><b>d)</b> puts the whole amount in Share Premium and uses the undifferentiated name instead of Share Premium-Preference.</li>
+</ul></div></div>
+<div class="q" id="q12_31" data-qid="12.31" data-ans="a">
+<div class="q-top">
+<span class="q-id">Q22 &nbsp;&middot;&nbsp; 12.31</span>
+<span class="q-tag">LO 2 - Reselling treasury shares - Medium</span>
+</div>
+<p class="q-stem">Tung Company paid HK$60,000 to buy back 12,000 shares of its HK$1 par value ordinary shares. These shares were sold later at a selling price of HK$7 per share. The entry to record the sale will include a</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>credit to Share Premium-Treasury for HK$24,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>credit to Retained Earnings for HK$24,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>debit to Share Premium-Treasury for HK$60,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>debit to Retained Earnings for HK$60,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: a) &nbsp;&middot;&nbsp; Treasury shares are carried at cost. Anything received above cost on resale is credited to Share Premium-Treasury, never recorded as a gain.</span>
+<div class="steps">Cost per share = 60,000 / 12,000 = HK$5<br>Resale price = HK$7 per share<br>Excess over cost = (7 - 5) x 12,000 = HK$24,000 -&gt; Share Premium-Treasury<br>Entry: Cash 84,000 Dr | Treasury Shares 60,000 Cr (at cost) | Share Premium-Treasury 24,000 Cr</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) credit to Retained Earnings</b> has the right number but the wrong account. A company cannot increase its retained earnings by trading in its own shares.</li>
+<li><b>c) and d)</b> have the direction wrong - these are credits, not debits, because the company received more than it paid.</li>
+<li>The par value of HK$1 is supplied purely as a distractor; it plays no part in treasury share accounting under the cost method.</li>
+</ul></div></div>
+<div class="q" id="q12_39" data-qid="12.39" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q23 &nbsp;&middot;&nbsp; 12.39</span>
+<span class="q-tag">LO 2 - Shares outstanding from balances - Medium</span>
+</div>
+<p class="q-stem">The following data is available for BOX Corporation at December 31, 2024:</p>
+<div class="q-data"><table><tbody>
+<tr><td>Ordinary shares, par &euro;10 (authorized 40,000 shares)</td><td>&euro;300,000</td></tr>
+<tr><td>Treasury shares (cost of &euro;15 per share)</td><td>&euro;900</td></tr>
+</tbody></table></div>
+<p class="q-stem">Based on this data, how many ordinary shares are outstanding?</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>40,000</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>30,000</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>39,940</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>29,940</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; You are given money balances, not share counts. Divide each balance by its own per-share amount, then subtract.</span>
+<div class="steps">Shares issued = &amp;euro;300,000 / &amp;euro;10 par = 30,000 shares<br>Treasury shares = &amp;euro;900 / &amp;euro;15 cost per share = 60 shares<br>Outstanding = 30,000 - 60 = 29,940 shares</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) 30,000</b> is the number <b>issued</b> and forgets to remove the treasury shares.</li>
+<li><b>a) 40,000</b> is the number <b>authorized</b> - never the same as outstanding, and no entry was ever made for it.</li>
+<li><b>c) 39,940</b> starts from the authorized figure instead of the issued figure.</li>
+<li>Note the two different per-share amounts: par &euro;10 for the issued shares, cost &euro;15 for the treasury shares. Using &euro;10 for both is the intended slip.</li>
+</ul></div></div>
+</section><section class="sec" id="ch14">
+<div class="sec-head">
+<div class="sec-num">14</div>
+<div class="sec-t">
+<span class="en">Chapter 14 &nbsp;&middot;&nbsp; about 10 minutes</span>
+<h2>Statement of Cash Flows</h2>
+<span class="sub">LO 1-2 - classifying activities, non-cash activities, and the indirect method</span>
+</div></div>
+<div class="zero"><span class="zero-label">EXPLAINED FROM ZERO</span>
+<p>The income statement is built on the <b>accrual</b> basis: you record revenue when you earn it, not when the cash arrives. The statement of cash flows answers the other question: <b>where did the cash actually come from and go?</b></p>
+<p>Every cash flow is sorted into one of three boxes. <b>Operating</b> - the day-to-day trading: cash from customers, cash to suppliers and employees. <b>Investing</b> - buying and selling long-term assets, and <b>lending money and collecting loans</b>. <b>Financing</b> - dealing with the owners and the lenders of principal: issuing shares, buying treasury shares, paying dividends, borrowing and repaying principal.</p>
+<p>Watch the two pairs that trip everyone. <b>Interest paid is operating</b> but <b>dividends paid are financing</b>. And <b>buying treasury shares is financing</b> - it uses cash, so it is never a non-cash item.</p>
+<p>Some big transactions involve <b>no cash at all</b>: converting bonds into shares, buying land by issuing shares, buying property with a mortgage. These are <b>significant non-cash activities</b>, reported in a <b>separate note or schedule</b>, never in the body of the statement.</p>
+<p>Then the <b>indirect method</b>. You start with net income - an accrual number - and walk it back to cash. Add back anything that reduced income without using cash (<b>depreciation</b>, a <b>loss</b>). Subtract anything that raised income without bringing in operating cash (a <b>gain</b>, whose full proceeds belong in investing). Then adjust for the changes in current assets and current liabilities.</p>
+</div>
+<div class="viz"><div class="viz-head"><span class="badge">Diagram</span><h3>The indirect method, in the order you should work it</h3></div><div class="viz-body">
+<svg viewBox="0 0 920 300" role="img" aria-label="Indirect method adjustments from net income to operating cash flow">
+  <defs><marker id="ar14" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0 0 L10 5 L0 10 z" fill="var(--line-2)"/></marker></defs>
+  <rect x="20" y="118" width="170" height="64" rx="12" fill="var(--def-bg)" stroke="var(--indigo)" stroke-width="1.5"/>
+  <text x="105" y="144" text-anchor="middle" font-size="14" font-weight="800" fill="var(--txt)">NET INCOME</text>
+  <text x="105" y="165" text-anchor="middle" font-size="11.5" fill="var(--muted)">accrual basis</text>
+  <line x1="194" y1="150" x2="238" y2="150" stroke="var(--line-2)" stroke-width="2" marker-end="url(#ar14)"/>
+  <rect x="242" y="18" width="410" height="60" rx="11" fill="var(--good-bg)" stroke="var(--emerald)" stroke-width="1.4"/>
+  <text x="258" y="42" font-size="13" font-weight="800" fill="var(--emerald)">ADD  +</text>
+  <text x="340" y="42" font-size="13" font-weight="700" fill="var(--txt)">depreciation, depletion, amortization</text>
+  <text x="258" y="64" font-size="13" font-weight="800" fill="var(--emerald)">ADD  +</text>
+  <text x="340" y="64" font-size="13" font-weight="700" fill="var(--txt)">loss on disposal</text>
+  <rect x="242" y="86" width="410" height="38" rx="11" fill="var(--warn-bg)" stroke="var(--rose)" stroke-width="1.4"/>
+  <text x="258" y="110" font-size="13" font-weight="800" fill="var(--rose)">LESS  -</text>
+  <text x="340" y="110" font-size="13" font-weight="700" fill="var(--txt)">gain on disposal  (its cash is in investing)</text>
+  <rect x="242" y="132" width="410" height="60" rx="11" fill="var(--panel-alt)" stroke="var(--line-2)" stroke-width="1.4"/>
+  <text x="258" y="156" font-size="13" font-weight="800" fill="var(--txt)">CURRENT ASSETS</text>
+  <text x="440" y="156" font-size="11.5" font-weight="800" fill="var(--rose)">up = subtract</text>
+  <text x="548" y="156" font-size="11.5" font-weight="800" fill="var(--emerald)">down = add</text>
+  <text x="258" y="180" font-size="13" font-weight="800" fill="var(--txt)">CURRENT LIABS</text>
+  <text x="440" y="180" font-size="11.5" font-weight="800" fill="var(--emerald)">up = add</text>
+  <text x="548" y="180" font-size="11.5" font-weight="800" fill="var(--rose)">down = subtract</text>
+  <line x1="656" y1="150" x2="700" y2="150" stroke="var(--line-2)" stroke-width="2" marker-end="url(#ar14)"/>
+  <rect x="704" y="110" width="196" height="80" rx="12" fill="var(--formula-bg)" stroke="var(--violet)" stroke-width="1.6"/>
+  <text x="802" y="140" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--violet)">NET CASH FROM</text>
+  <text x="802" y="160" text-anchor="middle" font-size="13.5" font-weight="800" fill="var(--violet)">OPERATING</text>
+  <text x="802" y="179" text-anchor="middle" font-size="11.5" fill="var(--muted)">cash basis</text>
+  <rect x="20" y="214" width="880" height="68" rx="11" fill="var(--panel)" stroke="var(--line)" stroke-width="1.3"/>
+  <text x="36" y="238" font-size="12" font-weight="800" fill="var(--indigo)">WHY A GAIN IS DEDUCTED</text>
+  <text x="36" y="260" font-size="12.5" font-weight="600" fill="var(--txt)">Sell equipment with a book value of 200,000 for 225,000: net income already contains the 25,000 gain, but the statement must report the</text>
+  <text x="36" y="277" font-size="12.5" font-weight="600" fill="var(--txt)">full 225,000 of cash under investing. Deducting the gain in operating stops the same 25,000 being counted twice.</text>
+</svg></div></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Classifying the three activities</p><b>Operating</b> - cash from customers; cash paid to suppliers and employees; interest and income taxes paid.<br><b>Investing</b> - buying and selling property, plant and equipment and long-term investments; <b>making loans to others and collecting the principal of those loans</b>.<br><b>Financing</b> - issuing shares; <b>buying treasury shares</b>; paying cash dividends; issuing and repaying bonds and notes (principal).<br>Under IFRS, interest and dividends <b>received</b> may be classified as either operating or investing.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Non-cash activities and format</p>Significant non-cash investing and financing activities are reported in a <b>separate note or schedule</b>, not in the body of the statement. Examples: conversion of bonds into ordinary shares, acquiring an asset by issuing bonds or shares, buying property with a mortgage, exchanging plant assets.<br><b>Buying treasury shares is not a non-cash item</b> - it uses cash, so it is a financing activity.<br>The order of presentation is always <span class='kw'>operating, then investing, then financing</span>.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Gross reporting</p>Inflows and outflows are reported <b>separately and gross</b>, not netted against each other.<br>If a company bought equipment for 198,000 and sold other equipment for 150,000, the statement shows <b>both</b> figures, not a single net 48,000.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">The indirect method: three groups of adjustments</p>Start with <b>net income</b>, then:<ol><li><b>Non-cash expenses</b> - add back depreciation, depletion and amortization.</li><li><b>Gains and losses</b> - <b>deduct a gain</b> and <b>add back a loss</b> on disposal. The reason: the <b>full proceeds</b> of the sale belong in investing activities, so the gain must be taken out of operating to avoid counting it twice.</li><li><b>Changes in current assets and current liabilities</b> - see the table below.</li></ol></div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">Reading a change in a current account</p><b>Receivables increased</b> -&gt; revenue earned on the accrual basis was <b>more</b> than the cash collected, so <b>deduct</b> the increase.<br><b>Receivables decreased</b> -&gt; cash collected exceeded revenue, so <b>add</b> the decrease.<br><b>Payables increased</b> -&gt; expenses incurred were <b>more</b> than the cash paid, so <b>add</b> the increase.<br><b>Prepaid expenses increased</b> -&gt; more cash was paid than was expensed, so <b>deduct</b> the increase.</div>
+<div class="card def"><span class="lbl">Concept</span><p class="term">The final step</p>Preparing the statement takes three steps: (1) convert net income from the accrual basis to the cash basis to get operating cash flow; (2) analyze the changes in non-current asset and liability accounts and classify them as investing or financing, or disclose them as non-cash; (3) <b>compare the net change in cash on the statement with the change in the Cash account</b> on the statement of financial position. The sources are the comparative statement of financial position, the current income statement, and additional information.<br>The indirect method is <b>easier and less costly</b> to prepare, and it shows why net income differs from operating cash flow.</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Formulas you must be able to write from memory</span>
+<div class="formula">Operating cash flow = Net income + Depreciation + Losses - Gains +/- Changes in current assets and liabilities</div>
+<ul class="sym">
+<li><b>Depreciation</b> &mdash; and depletion and amortization - always added back</li>
+<li><b>Losses</b> &mdash; added back; they reduced income but used no cash</li>
+<li><b>Gains</b> &mdash; deducted; the cash is reported in investing instead</li>
+<li><b>when to use it</b> &mdash; Use for every indirect-method question. Work down the list in order and nothing is missed.</li>
+</ul>
+<div class="formula">Current assets:  increase -> SUBTRACT,  decrease -> ADD</div>
+<ul class="sym">
+<li><b>Current assets</b> &mdash; accounts receivable, inventory, prepaid expenses</li>
+<li><b>Memory hook</b> &mdash; the asset and the cash move in opposite directions</li>
+<li><b>when to use it</b> &mdash; Use for receivables, inventory and prepaids in the operating section.</li>
+</ul>
+<div class="formula">Current liabilities:  increase -> ADD,  decrease -> SUBTRACT</div>
+<ul class="sym">
+<li><b>Current liabilities</b> &mdash; accounts payable, accrued expenses payable</li>
+<li><b>Memory hook</b> &mdash; the liability and the cash move in the same direction</li>
+<li><b>when to use it</b> &mdash; Use for payables and accruals in the operating section.</li>
+</ul>
+<div class="formula">Net cash from investing = Proceeds from sales of long-term assets and investments - Purchases of them</div>
+<ul class="sym">
+<li><b>Proceeds</b> &mdash; the full cash received, including any gain, not just the book value</li>
+<li><b>Loans</b> &mdash; making a loan is an outflow; collecting its principal is an inflow</li>
+<li><b>when to use it</b> &mdash; Use for the investing section. A share issue and a bond issue belong in financing, not here.</li>
+</ul>
+<div class="formula">Net cash from financing = Shares issued + Debt issued - Debt principal repaid - Dividends paid - Treasury shares bought</div>
+<ul class="sym">
+<li><b>Dividends paid</b> &mdash; financing; interest paid is operating</li>
+<li><b>Treasury shares</b> &mdash; an outflow in financing</li>
+<li><b>when to use it</b> &mdash; Use for the financing section. Accounts payable is operating and investments are investing, however they are listed in the question.</li>
+</ul>
+<div class="formula">Cash received on a disposal = Book value + Gain    (or  Book value - Loss)</div>
+<ul class="sym">
+<li><b>Book value</b> &mdash; cost minus accumulated depreciation at the disposal date</li>
+<li><b>when to use it</b> &mdash; Use when the question gives a book value and a gain and asks what appears in investing activities.</li>
+</ul>
+</div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Worked example &mdash; every step shown</span><p class="term">The operating section, line by line</p><p style="font-size:14.8px;line-height:1.85;margin:0">Yanbu Trading reports net income of <b>&euro;240,000</b> for 2025. Depreciation expense was &euro;46,000. Accounts receivable rose &euro;18,000, inventory fell &euro;11,000, prepaid expenses rose &euro;4,000, accounts payable fell &euro;9,000, accrued expenses payable rose &euro;6,000. The company recorded a &euro;15,000 gain on the sale of equipment and a &euro;3,000 loss on the retirement of a machine.</p>
+<div class="work"><h4>Working</h4><ol>
+<li><b>Start with net income:</b> &euro;240,000.</li>
+<li><b>Add back depreciation,</b> &euro;46,000 - it reduced income but moved no cash.</li>
+<li><b>Receivables rose &euro;18,000 - subtract.</b> Revenue earned on the accrual basis was more than the cash actually collected.</li>
+<li><b>Inventory fell &euro;11,000 - add.</b> Goods were sold out of existing stock, so less cash went to suppliers.</li>
+<li><b>Prepaid expenses rose &euro;4,000 - subtract.</b> More cash was paid out than was charged to expense.</li>
+<li><b>Payables fell &euro;9,000 - subtract.</b> More cash was paid to suppliers than the expense recognized.</li>
+<li><b>Accrued expenses payable rose &euro;6,000 - add.</b> Expenses were incurred but not yet paid.</li>
+<li><b>Subtract the &euro;15,000 gain.</b> The whole proceeds of that equipment sale belong in investing activities, so leaving the gain in operating would count it twice.</li>
+<li><b>Add back the &euro;3,000 loss</b> for the same reason in reverse - it reduced income without using cash.</li>
+<li><b>Total:</b> 240,000 + 46,000 - 18,000 + 11,000 - 4,000 - 9,000 + 6,000 - 15,000 + 3,000 = <b>&euro;260,000</b>.</li>
+</ol>
+<div class="ans">Net cash provided by operating activities = &euro;260,000</div></div>
+<p style="margin:12px 0 0;font-size:14.2px;line-height:1.85;color:var(--txt)">Work the list in the same order every time: net income, non-cash expenses, gains and losses, then the current accounts. Nine adjustments in one question is exactly the kind of item your professor marks as Hard, and order is what keeps you from dropping one.</p></div>
+<div class="lab"><small>MINI LAB</small><h3>Indirect method calculator</h3>
+<div class="lab-grid">
+  <div><label for="l14-ni">Net income</label><input id="l14-ni" type="number" value="240000"></div>
+  <div><label for="l14-dep">Depreciation / amortization</label><input id="l14-dep" type="number" value="46000"></div>
+  <div><label for="l14-gain">Gain on disposal</label><input id="l14-gain" type="number" value="15000"></div>
+  <div><label for="l14-loss">Loss on disposal</label><input id="l14-loss" type="number" value="3000"></div>
+  <div><label for="l14-ca">Change in current assets (+ up / - down)</label><input id="l14-ca" type="number" value="11000"></div>
+  <div><label for="l14-cl">Change in current liabilities (+ up / - down)</label><input id="l14-cl" type="number" value="-3000"></div>
+</div>
+<div class="lab-out" id="l14-out"></div>
+<p style="margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.7">For the current-account boxes, enter the <b>net</b> change: receivables up 18,000 and inventory down 11,000 and prepaid up 4,000 gives a net current-asset change of +11,000.</p>
+</div>
+<div class="trap-box"><small class="warn">EXAM TRAPS IN THIS CHAPTER</small><ul>
+<li><b>Dividends paid are financing; interest paid is operating.</b> They are deliberately listed next to each other.</li>
+<li><b>Buying treasury shares is a financing activity, not a non-cash item</b> - it uses cash.</li>
+<li>A gain on disposal is <b>deducted</b> in the operating section, while the <b>full proceeds</b> appear in investing. Only taking out the gain once is the error.</li>
+<li><b>Acquiring land by issuing shares is non-cash</b> and belongs in a note. In list questions it is placed among genuine cash flows to inflate your total.</li>
+<li>Inflows and outflows must be shown <b>gross</b>. An option that nets a purchase against a sale is wrong.</li>
+<li>A long-term investment in bonds is <b>investing</b>, even though bonds sound like financing. Financing covers the company's <b>own</b> borrowing.</li>
+<li>In a list question, net income is <b>operating</b> - it never belongs in the investing or financing total.</li>
+<li>Making a loan to another company is <b>investing</b>, not financing.</li>
+</ul></div>
+<div class="card"><span class="lbl" style="font-size:10.5px;letter-spacing:1.7px;text-transform:uppercase;font-weight:800;color:var(--indigo)">Practice &mdash; 7 questions</span><p style="font-size:14.2px;color:var(--muted);margin:0 0 4px">Every question below is taken from your professor's own practice file, and every key was re-checked by calculation.</p></div>
+<div class="q" id="q14_6" data-qid="14.6" data-ans="a">
+<div class="q-top">
+<span class="q-id">Q24 &nbsp;&middot;&nbsp; 14.6</span>
+<span class="q-tag">LO 1 - Financing activities - Medium</span>
+</div>
+<p class="q-stem">Joy Elle's Vegetable Market had the following transactions during 2024:</p>
+<div class="q-data"><table><tbody>
+<tr><td>1. Issued $100,000 of par value ordinary shares for cash</td><td></td></tr>
+<tr><td>2. Repaid a 6-year note payable in the amount of $44,000</td><td></td></tr>
+<tr><td>3. Acquired land by issuing ordinary shares of par value $200,000</td><td></td></tr>
+<tr><td>4. Declared and paid a cash dividend of $4,000</td><td></td></tr>
+<tr><td>5. Sold a non-current investment (cost $84,000) for cash of $12,000</td><td></td></tr>
+<tr><td>6. Acquired an investment in another company's shares for cash of $24,000</td><td></td></tr>
+</tbody></table></div>
+<p class="q-stem">What is the net cash provided by financing activities?</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$52,000</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$100,000</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$56,000</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$36,000</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: a) &nbsp;&middot;&nbsp; Pick out only the financing items: dealing with owners and with the principal of debt. Items 3, 5 and 6 are not financing.</span>
+<div class="steps">Shares issued for cash            + 100,000<br>Note payable repaid               -  44,000<br>Cash dividend paid                -   4,000<br>                                  ---------<br>Net cash from financing             $52,000<br><br>(item 3 is NON-CASH; items 5 and 6 are INVESTING)</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>c) $56,000</b> leaves out the $4,000 dividend. Dividends paid are financing, even though interest paid is operating.</li>
+<li><b>b) $100,000</b> counts only the share issue and ignores both outflows.</li>
+<li><b>Item 3 is the big trap</b>: land acquired by issuing shares at par value $200,000 involves no cash at all and is disclosed in a note.</li>
+</ul></div></div>
+<div class="q" id="q14_7" data-qid="14.7" data-ans="c">
+<div class="q-top">
+<span class="q-id">Q25 &nbsp;&middot;&nbsp; 14.7</span>
+<span class="q-tag">LO 1 - Investing activities - Medium</span>
+</div>
+<p class="q-stem">Joy Elle's Vegetable Market had the following transactions during 2024:</p>
+<div class="q-data"><table><tbody>
+<tr><td>1. Issued $100,000 of par value ordinary shares for cash</td><td></td></tr>
+<tr><td>2. Repaid a 6-year note payable in the amount of $44,000</td><td></td></tr>
+<tr><td>3. Acquired land by issuing ordinary shares of par value $200,000</td><td></td></tr>
+<tr><td>4. Declared and paid a cash dividend of $4,000</td><td></td></tr>
+<tr><td>5. Sold a non-current investment (cost $84,000) for cash of $12,000</td><td></td></tr>
+<tr><td>6. Acquired an investment in another company's shares for cash of $24,000</td><td></td></tr>
+</tbody></table></div>
+<p class="q-stem">What is the net cash provided by investing activities?</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$24,000</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$64,000</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>($12,000)</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$12,000</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: c) &nbsp;&middot;&nbsp; Only the two investment transactions are investing, and the purchase exceeds the proceeds, so the section is a net outflow.</span>
+<div class="steps">Sale of non-current investment    +  12,000   (the CASH received, not the $84,000 cost)<br>Purchase of investment            -  24,000<br>                                  ---------<br>Net cash used by investing         ($12,000)</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>d) $12,000</b> has the right figure with the wrong sign - more cash went out than came in, so it must be in brackets.</li>
+<li><b>a) $24,000</b> counts only the purchase.</li>
+<li>The <b>$84,000 cost</b> of the investment sold is a distractor. The statement of cash flows reports the <b>cash received</b>, which is $12,000; the $72,000 loss belongs in the operating section as an add-back.</li>
+</ul></div></div>
+<div class="q" id="q14_10" data-qid="14.10" data-ans="a">
+<div class="q-top">
+<span class="q-id">Q26 &nbsp;&middot;&nbsp; 14.10</span>
+<span class="q-tag">LO 1 - Format - Easy</span>
+</div>
+<p class="q-stem">The order of presentation of activities on the statement of cash flows is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>operating, investing, and financing.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>operating, financing, and investing.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>financing, operating, and investing.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>financing, investing, and operating.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: a) &nbsp;&middot;&nbsp; The order is fixed and never varies: operating first, then investing, then financing.</span>
+<div class="steps">1. Operating activities<br>2. Investing activities<br>3. Financing activities<br>4. Net change in cash, then beginning and ending cash balances</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li>All three wrong options simply shuffle the order. Memory hook: <b>O-I-F</b>, alphabetical in neither direction but always in that sequence.</li>
+<li>The statement then ends by reconciling the net change in cash to the opening and closing Cash balances.</li>
+<li>Significant non-cash activities follow in a <b>separate note or schedule</b> after the body of the statement.</li>
+</ul></div></div>
+<div class="q" id="q14_13" data-qid="14.13" data-ans="d">
+<div class="q-top">
+<span class="q-id">Q27 &nbsp;&middot;&nbsp; 14.13</span>
+<span class="q-tag">LO 1 - Non-cash activities - Easy</span>
+</div>
+<p class="q-stem">Indicate where the transaction of purchasing land and a building with a mortgage would appear, if at all, on the indirect statement of cash flows.</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>Operating activities section</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>Investing activities section</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>Financing activities section</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>Does not represent a cash flow</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: d) &nbsp;&middot;&nbsp; No cash moved. The seller was paid with a mortgage, not with money, so nothing enters the body of the statement.</span>
+<div class="steps">Land and building acquired  &lt;-  paid for with a mortgage, NOT cash<br>-&gt; no cash inflow, no cash outflow<br>-&gt; reported as a SIGNIFICANT NON-CASH ACTIVITY in a separate note or schedule</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>b) Investing</b> is tempting because land and buildings are investing assets - but only when cash actually changes hands.</li>
+<li><b>c) Financing</b> is tempting because a mortgage is debt - but the mortgage was not a cash borrowing.</li>
+<li>The same logic covers <b>converting bonds into ordinary shares</b>, <b>acquiring an asset by issuing shares</b>, and <b>exchanging plant assets</b>. Note the contrast with <b>buying treasury shares</b>, which does use cash and is financing.</li>
+</ul></div></div>
+<div class="q" id="q14_20" data-qid="14.20" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q28 &nbsp;&middot;&nbsp; 14.20</span>
+<span class="q-tag">LO 2 - Indirect method - Medium</span>
+</div>
+<p class="q-stem">Wilton Company reported net income of $80,000 for the year. During the year, accounts receivable decreased by $7,000, accounts payable increased by $3,000 and depreciation expense of $5,000 was recorded. Net cash provided by operating activities for the year is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$70,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$95,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$79,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$75,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; Every adjustment here happens to be an addition: a current asset fell, a current liability rose, and depreciation is a non-cash expense.</span>
+<div class="steps">Net income                                  80,000<br>Add: decrease in accounts receivable        + 7,000<br>Add: increase in accounts payable           + 3,000<br>Add: depreciation expense                   + 5,000<br>                                            -------<br>Net cash provided by operating activities  $95,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>d) $75,000</b> reverses the sign rule on both current accounts: 80,000 - 7,000 - 3,000 + 5,000.</li>
+<li><b>a) $70,000</b> does the same and also leaves out the depreciation add-back: 80,000 - 7,000 - 3,000.</li>
+<li><b>c) $79,000</b> gets the receivable right but reverses the payable and the depreciation: 80,000 + 7,000 - 3,000 - 5,000.</li>
+<li>Sign rule to carry into the exam: <b>current asset down = add, current liability up = add</b>. Both mean more cash than the accrual figures show.</li>
+</ul></div></div>
+<div class="q" id="q14_23" data-qid="14.23" data-ans="b">
+<div class="q-top">
+<span class="q-id">Q29 &nbsp;&middot;&nbsp; 14.23</span>
+<span class="q-tag">LO 2 - Indirect method with a gain - Medium</span>
+</div>
+<p class="q-stem">Harbor Company reported net income of $90,000 for the year ended December 31, 2024. During the year, inventories decreased by $12,000, accounts payable decreased by $18,000, depreciation expense was $20,000 and a gain on disposal of equipment of $9,000 was recorded. Net cash provided by operating activities in 2024 using the indirect method was</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$149,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$95,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$107,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$85,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: b) &nbsp;&middot;&nbsp; This one mixes all four adjustment types, including a gain that must be deducted because its cash belongs in investing.</span>
+<div class="steps">Net income                                   90,000<br>Add: decrease in inventories                + 12,000<br>Less: decrease in accounts payable          - 18,000<br>Add: depreciation expense                   + 20,000<br>Less: gain on disposal of equipment         -  9,000<br>                                            --------<br>Net cash provided by operating activities   $95,000</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>a) $149,000</b> adds every figure without looking at its sign: 90 + 12 + 18 + 20 + 9 (in thousands).</li>
+<li><b>c) $107,000</b> reverses both current-account signs: 90 - 12 + 18 + 20 - 9. It subtracts the inventory decrease and adds the payable decrease, which is backwards on both.</li>
+<li><b>d) $85,000</b> reverses every single adjustment: 90 - 12 + 18 - 20 + 9.</li>
+<li>The gain is deducted precisely because the <b>full proceeds</b> of the sale already appear in investing activities - leaving it in operating would count it twice.</li>
+</ul></div></div>
+<div class="q" id="q14_35" data-qid="14.35" data-ans="a">
+<div class="q-top">
+<span class="q-id">Q30 &nbsp;&middot;&nbsp; 14.35</span>
+<span class="q-tag">LO 2 - Investing activities - Hard</span>
+</div>
+<p class="q-stem">The following data are available for Nichols Corporation:</p>
+<div class="q-data"><table><tbody>
+<tr><td>Sale of land</td><td>$400,000</td></tr>
+<tr><td>Sale of equipment</td><td>200,000</td></tr>
+<tr><td>Issuance of ordinary shares</td><td>280,000</td></tr>
+<tr><td>Purchase of equipment</td><td>120,000</td></tr>
+<tr><td>Payment of cash dividends</td><td>240,000</td></tr>
+</tbody></table></div>
+<p class="q-stem">Net cash provided by investing activities is</p>
+<ul class="q-list">
+<li><button type="button" class="opt" data-letter="a"><span class="ltr-badge">a</span><span>$480,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="b"><span class="ltr-badge">b</span><span>$520,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="c"><span class="ltr-badge">c</span><span>$600,000.</span></button></li>
+<li><button type="button" class="opt" data-letter="d"><span class="ltr-badge">d</span><span>$760,000.</span></button></li>
+</ul>
+<button type="button" class="q-reveal">Show answer</button>
+<div class="q-exp">
+<span class="why">Correct answer: a) &nbsp;&middot;&nbsp; Keep only the long-term asset transactions. The share issue and the dividend are financing and must be left out.</span>
+<div class="steps">Sale of land                       + 400,000<br>Sale of equipment                  + 200,000<br>Purchase of equipment              - 120,000<br>                                   ---------<br>Net cash provided by investing      $480,000<br><br>(issuance of shares and payment of dividends = FINANCING)</div>
+<b style="font-size:13px;color:var(--rose)">Why the other options tempt you</b>
+<ul class="distract">
+<li><b>c) $600,000</b> adds the two sales and forgets to deduct the equipment purchase.</li>
+<li><b>d) $760,000</b> pulls the $280,000 share issue into investing - it belongs in financing.</li>
+<li><b>b) $520,000</b> throws every line into one total: 400 + 200 + 280 - 120 - 240 (in thousands). The discipline that gets this right every time is to <b>label each line O, I or F before you add anything</b>.</li>
+</ul></div></div>
+</section><section class="sec" id="flash"><div class="sec-head"><div class="sec-num">FC</div><div class="sec-t"><span class="en">Fast revision</span><h2>Flashcards</h2><span class="sub">Click a card to flip it. These are the single-fact recalls that decide the easy marks.</span></div></div><div class="card"><button type="button" id="flipAll" class="q-reveal" style="margin-bottom:14px">Flip all cards</button><div class="fc-wrap"><div class="fc" id="fc0" tabindex="0" role="button" aria-label="Flashcard 1"><div class="fc-q">Is a motor-vehicle licence part of a truck's cost?</div><div class="fc-a">No - it recurs annually, so it is an operating expense.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc1" tabindex="0" role="button" aria-label="Flashcard 2"><div class="fc-q">Paving a parking lot: Land or Land Improvements?</div><div class="fc-a">Land Improvements - it has a limited life and is depreciated.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc2" tabindex="0" role="button" aria-label="Flashcard 3"><div class="fc-q">Cost of demolishing an old building on land you bought?</div><div class="fc-a">Added to Land. Any salvage proceeds are subtracted.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc3" tabindex="0" role="button" aria-label="Flashcard 4"><div class="fc-q">Straight-line formula?</div><div class="fc-a">(Cost - Residual value) / Useful life in years.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc4" tabindex="0" role="button" aria-label="Flashcard 5"><div class="fc-q">Bought an asset on 1 April. How much of the year's depreciation?</div><div class="fc-a">9/12 of the annual figure - count from the month of purchase.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc5" tabindex="0" role="button" aria-label="Flashcard 6"><div class="fc-q">Units-of-activity rate?</div><div class="fc-a">(Cost - Residual) / Total estimated units, then x units used this period.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc6" tabindex="0" role="button" aria-label="Flashcard 7"><div class="fc-q">Where does a revaluation increase go?</div><div class="fc-a">Revaluation Surplus, in equity - never to income.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc7" tabindex="0" role="button" aria-label="Flashcard 8"><div class="fc-q">First step before recording a mid-year sale of equipment?</div><div class="fc-a">Record depreciation up to the disposal date.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc8" tabindex="0" role="button" aria-label="Flashcard 9"><div class="fc-q">Depletion is based on units extracted or units sold?</div><div class="fc-a">Extracted. Only the sold portion becomes cost of goods sold; the rest stays in inventory.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc9" tabindex="0" role="button" aria-label="Flashcard 10"><div class="fc-q">Are research costs an intangible asset?</div><div class="fc-a">No - research costs are expensed as incurred.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc10" tabindex="0" role="button" aria-label="Flashcard 11"><div class="fc-q">Why are trademarks usually not amortized?</div><div class="fc-a">They can be renewed indefinitely, so they have an indefinite life.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc11" tabindex="0" role="button" aria-label="Flashcard 12"><div class="fc-q">Withheld Social Security taxes - expense or liability?</div><div class="fc-a">A current liability. They are part of the employees' gross pay.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc12" tabindex="0" role="button" aria-label="Flashcard 13"><div class="fc-q">Two conditions for recording a provision?</div><div class="fc-a">The outflow is probable AND the amount can be reliably estimated.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc13" tabindex="0" role="button" aria-label="Flashcard 14"><div class="fc-q">Year-end warranty liability formula?</div><div class="fc-a">Warranty expense for the year minus the cost of claims honored during the year.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc14" tabindex="0" role="button" aria-label="Flashcard 15"><div class="fc-q">Is an adjusting entry needed for current maturities?</div><div class="fc-a">No - the amount is simply reclassified when the statement is prepared.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc15" tabindex="0" role="button" aria-label="Flashcard 16"><div class="fc-q">Working capital vs current ratio?</div><div class="fc-a">Working capital = CA - CL (a subtraction). Current ratio = CA / CL (a division).</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc16" tabindex="0" role="button" aria-label="Flashcard 17"><div class="fc-q">What does the contractual rate determine?</div><div class="fc-a">Only the cash interest: face value x contractual rate.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc17" tabindex="0" role="button" aria-label="Flashcard 18"><div class="fc-q">Contractual rate below market rate - discount or premium?</div><div class="fc-a">Discount. The bond is stingy, so investors pay less than face.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc18" tabindex="0" role="button" aria-label="Flashcard 19"><div class="fc-q">A bond issued at 103 - what does 103 mean?</div><div class="fc-a">103% of face value.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc19" tabindex="0" role="button" aria-label="Flashcard 20"><div class="fc-q">Total cost of borrowing with a discount?</div><div class="fc-a">Total interest paid PLUS the discount.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc20" tabindex="0" role="button" aria-label="Flashcard 21"><div class="fc-q">Total cost of borrowing with a premium?</div><div class="fc-a">Total interest paid MINUS the premium.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc21" tabindex="0" role="button" aria-label="Flashcard 22"><div class="fc-q">Redemption price above carrying value - gain or loss?</div><div class="fc-a">A loss, and it is debited.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc22" tabindex="0" role="button" aria-label="Flashcard 23"><div class="fc-q">At what amount is Bonds Payable debited on redemption?</div><div class="fc-a">Its carrying value - not face value and not the price paid.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc23" tabindex="0" role="button" aria-label="Flashcard 24"><div class="fc-q">Is a journal entry made for authorized shares?</div><div class="fc-a">No. Authorization alone creates no entry.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc24" tabindex="0" role="button" aria-label="Flashcard 25"><div class="fc-q">Shares issued at $11 with $2 par - what goes to Share Capital?</div><div class="fc-a">Only $2 per share. The other $9 goes to Share Premium.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc25" tabindex="0" role="button" aria-label="Flashcard 26"><div class="fc-q">Shares issued for land, shares actively traded - which value?</div><div class="fc-a">The market value of the shares, not the asset's advertised price.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc26" tabindex="0" role="button" aria-label="Flashcard 27"><div class="fc-q">At what amount are treasury shares recorded?</div><div class="fc-a">At the cost paid to reacquire them.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc27" tabindex="0" role="button" aria-label="Flashcard 28"><div class="fc-q">Treasury shares resold above cost - where does the excess go?</div><div class="fc-a">Share Premium-Treasury. Never a gain and never Retained Earnings.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc28" tabindex="0" role="button" aria-label="Flashcard 29"><div class="fc-q">Outstanding shares formula?</div><div class="fc-a">Issued shares minus treasury shares.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc29" tabindex="0" role="button" aria-label="Flashcard 30"><div class="fc-q">Dividends paid - which activity? Interest paid?</div><div class="fc-a">Dividends paid are financing; interest paid is operating.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc30" tabindex="0" role="button" aria-label="Flashcard 31"><div class="fc-q">Buying treasury shares - financing or non-cash?</div><div class="fc-a">Financing. It uses cash.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc31" tabindex="0" role="button" aria-label="Flashcard 32"><div class="fc-q">Buying property with a mortgage - where on the statement?</div><div class="fc-a">Nowhere in the body. It is a significant non-cash activity in a note.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc32" tabindex="0" role="button" aria-label="Flashcard 33"><div class="fc-q">Order of the three sections?</div><div class="fc-a">Operating, then investing, then financing.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc33" tabindex="0" role="button" aria-label="Flashcard 34"><div class="fc-q">Accounts receivable increased - add or subtract?</div><div class="fc-a">Subtract. Accrual revenue exceeded the cash collected.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc34" tabindex="0" role="button" aria-label="Flashcard 35"><div class="fc-q">Accounts payable increased - add or subtract?</div><div class="fc-a">Add. Expenses incurred exceeded the cash paid.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc35" tabindex="0" role="button" aria-label="Flashcard 36"><div class="fc-q">Why is a gain on disposal deducted in operating activities?</div><div class="fc-a">Because the full proceeds are reported in investing; otherwise it is counted twice.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc36" tabindex="0" role="button" aria-label="Flashcard 37"><div class="fc-q">Making a loan to another company - which activity?</div><div class="fc-a">Investing. Financing covers the company's own borrowing.</div><div class="fc-hint">click to flip</div></div><div class="fc" id="fc37" tabindex="0" role="button" aria-label="Flashcard 38"><div class="fc-q">Last step in preparing the statement?</div><div class="fc-a">Compare the net change in cash with the change in the Cash account.</div><div class="fc-hint">click to flip</div></div></div></div></section><section class="sec" id="gloss"><div class="sec-head"><div class="sec-num">AZ</div><div class="sec-t"><span class="en">Reference</span><h2>Glossary</h2><span class="sub">Every term the five chapters rely on, in the order the chapters introduce them.</span></div></div><div class="tbl-wrap"><table class="gloss"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody><tr><td>Plant assets</td><td>Tangible resources used in operations over more than one period and not intended for sale.</td></tr><tr><td>Capital expenditure</td><td>A cost added to a plant asset account because it increases efficiency, capacity or useful life.</td></tr><tr><td>Revenue expenditure</td><td>A cost expensed immediately because it only maintains the asset in working order.</td></tr><tr><td>Land Improvements</td><td>Structural additions with limited lives - paving, lights, fences, driveways. Depreciated, unlike land.</td></tr><tr><td>Depreciation</td><td>The allocation of a plant asset's cost to expense over its useful life. Not a valuation and not a cash fund.</td></tr><tr><td>Residual value</td><td>The expected value of an asset at the end of its useful life. Also called salvage value.</td></tr><tr><td>Book value</td><td>Cost minus accumulated depreciation. The figure you compare with proceeds on a disposal.</td></tr><tr><td>Accumulated depreciation</td><td>A contra-asset account holding all depreciation recorded on an asset to date.</td></tr><tr><td>Revaluation surplus</td><td>The credit arising when a revalued asset's fair value exceeds its carrying amount. Reported in equity, not income.</td></tr><tr><td>Depletion</td><td>The allocation of the cost of a natural resource to expense, using units extracted.</td></tr><tr><td>Amortization</td><td>The allocation of the cost of a limited-life intangible asset to expense.</td></tr><tr><td>Goodwill</td><td>The value of a business's favourable attributes, recorded only when a whole business is acquired. Not amortized.</td></tr><tr><td>Current liability</td><td>An obligation expected to be settled within one year out of current assets.</td></tr><tr><td>Provision</td><td>A liability of uncertain timing or amount, recorded when an outflow is probable and reliably estimable.</td></tr><tr><td>Current maturities</td><td>The portion of long-term debt due within the next year, reclassified as current with no adjusting entry.</td></tr><tr><td>Working capital</td><td>Current assets minus current liabilities.</td></tr><tr><td>Current ratio</td><td>Current assets divided by current liabilities, expressed as a ratio.</td></tr><tr><td>Bond indenture</td><td>The legal document setting out bondholders' rights and the issuer's obligations.</td></tr><tr><td>Face value</td><td>The principal repaid at maturity and the base for every cash interest payment.</td></tr><tr><td>Contractual (stated) rate</td><td>The annual rate printed on the bond. It fixes the cash interest only.</td></tr><tr><td>Market interest rate</td><td>The rate investors demand for lending. It fixes the bond's price.</td></tr><tr><td>Discount on bonds</td><td>The shortfall when bonds sell below face value, because the contractual rate is below the market rate.</td></tr><tr><td>Premium on bonds</td><td>The excess when bonds sell above face value, because the contractual rate is above the market rate.</td></tr><tr><td>Carrying value</td><td>The balance of Bonds Payable on the books, compared with the redemption price to find a gain or loss.</td></tr><tr><td>Authorized shares</td><td>The maximum number of shares the charter permits. No journal entry is ever made for them.</td></tr><tr><td>Issued shares</td><td>Shares actually sold to investors.</td></tr><tr><td>Outstanding shares</td><td>Issued shares minus treasury shares. These vote and receive dividends.</td></tr><tr><td>Par value</td><td>A legal amount per share fixed in the charter. It is legal capital, not market value.</td></tr><tr><td>Share premium</td><td>The amount received on a share issue in excess of par or stated value.</td></tr><tr><td>Treasury shares</td><td>A corporation's own shares reacquired, carried at cost in a contra-equity account.</td></tr><tr><td>Operating activities</td><td>Cash flows from day-to-day trading, including interest and taxes paid.</td></tr><tr><td>Investing activities</td><td>Cash flows from buying and selling long-term assets and investments, and from making and collecting loans.</td></tr><tr><td>Financing activities</td><td>Cash flows with owners and with the principal of debt - share issues, treasury shares, dividends, borrowing.</td></tr><tr><td>Significant non-cash activity</td><td>A large investing or financing transaction involving no cash, disclosed in a separate note or schedule.</td></tr><tr><td>Indirect method</td><td>Starting from net income and adjusting it to net cash provided by operating activities.</td></tr></tbody></table></div></section><footer>ACCT 110 &middot; Practice Questions, Chapters 9&ndash;14 &mdash; condensed into a single 45-minute revision pass. Content, examples and questions are drawn from the practice file supplied by the course. Every numeric key on this page was verified by independent calculation before publication; all 47 checks agreed with the file's own answer key. Progress is stored in this browser only.</footer></main></div>
+<script>
+(function(){
+"use strict";
+var root=document.documentElement;
+function getLS(k,d){try{return localStorage.getItem(k)||d;}catch(e){return d;}}
+function putLS(k,v){try{localStorage.setItem(k,v);return true;}catch(e){return false;}}
+
+/* 1 - theme and reading size */
+var themeBtn=document.getElementById("themeBtn");
+function setTheme(t){
+  root.dataset.studioTheme=t;
+  themeBtn.textContent = t==="dark" ? "\u2600 Light mode" : "\u263E Dark mode";
+  themeBtn.setAttribute("aria-pressed",String(t==="dark"));
+  putLS("acct110-theme",t);
+}
+setTheme(getLS("acct110-theme","light"));
+themeBtn.addEventListener("click",function(){setTheme(root.dataset.studioTheme==="dark"?"light":"dark");});
+
+var readingBtn=document.getElementById("readingBtn");
+function setReading(v){
+  root.dataset.reading=v;
+  readingBtn.textContent = v==="large" ? "Aa \u00B7 Standard text" : "Aa \u00B7 Larger text";
+  readingBtn.setAttribute("aria-pressed",String(v==="large"));
+  putLS("acct110-reading",v);
+}
+setReading(getLS("acct110-reading","normal"));
+readingBtn.addEventListener("click",function(){setReading(root.dataset.reading==="large"?"normal":"large");});
+
+/* 2 - question answering */
+var answered={};
+try{answered=JSON.parse(getLS("acct110-answered","{}"))||{};}catch(e){answered={};}
+var TOTALQ=document.querySelectorAll(".q").length;
+
+function paint(qEl,picked){
+  var correct=qEl.getAttribute("data-ans");
+  var btns=qEl.querySelectorAll(".opt");
+  for(var i=0;i<btns.length;i++){
+    var L=btns[i].getAttribute("data-letter");
+    btns[i].classList.remove("correct","wrong");
+    if(L===correct) btns[i].classList.add("correct");
+    else if(picked && L===picked) btns[i].classList.add("wrong");
+  }
+  var exp=qEl.querySelector(".q-exp");
+  if(exp) exp.classList.add("show");
+}
+
+function progress(){
+  var done=0; for(var k in answered){ if(answered.hasOwnProperty(k)) done++; }
+  var pct = TOTALQ ? Math.round(done/TOTALQ*100) : 0;
+  var bar=document.getElementById("progBar"); if(bar) bar.style.width=pct+"%";
+  var lbl=document.getElementById("progLabel"); if(lbl) lbl.textContent=done+" / "+TOTALQ;
+}
+
+var qs=document.querySelectorAll(".q");
+for(var qi=0;qi<qs.length;qi++){
+  (function(qEl){
+    var key=qEl.getAttribute("data-qid");
+    var opts=qEl.querySelectorAll(".opt");
+    for(var oi=0;oi<opts.length;oi++){
+      opts[oi].addEventListener("click",function(){
+        var L=this.getAttribute("data-letter");
+        answered[key]=L;
+        putLS("acct110-answered",JSON.stringify(answered));
+        paint(qEl,L);
+        progress();
+      });
+    }
+    var rev=qEl.querySelector(".q-reveal");
+    if(rev) rev.addEventListener("click",function(){
+      var exp=qEl.querySelector(".q-exp");
+      var open=exp.classList.contains("show");
+      if(open){ exp.classList.remove("show"); this.textContent="Show answer"; }
+      else {
+        if(!answered[key]){ answered[key]="revealed"; putLS("acct110-answered",JSON.stringify(answered)); }
+        paint(qEl,null); this.textContent="Hide answer"; progress();
+      }
+    });
+    if(answered[key]) paint(qEl, answered[key]==="revealed"?null:answered[key]);
+  })(qs[qi]);
+}
+progress();
+
+var resetBtn=document.getElementById("resetBtn");
+if(resetBtn) resetBtn.addEventListener("click",function(){
+  answered={}; putLS("acct110-answered","{}");
+  var all=document.querySelectorAll(".opt");
+  for(var i=0;i<all.length;i++) all[i].classList.remove("correct","wrong");
+  var exps=document.querySelectorAll(".q-exp");
+  for(var j=0;j<exps.length;j++) exps[j].classList.remove("show");
+  var revs=document.querySelectorAll(".q-reveal");
+  for(var r=0;r<revs.length;r++) revs[r].textContent="Show answer";
+  progress();
+});
+
+/* 3 - flashcards */
+var cards=document.querySelectorAll(".fc");
+for(var c=0;c<cards.length;c++){
+  cards[c].addEventListener("click",function(){ this.classList.toggle("flip"); });
+  cards[c].addEventListener("keydown",function(e){
+    if(e.key==="Enter"||e.key===" "){ e.preventDefault(); this.classList.toggle("flip"); }
+  });
+}
+var flipAll=document.getElementById("flipAll");
+if(flipAll) flipAll.addEventListener("click",function(){
+  var anyClosed=false;
+  for(var i=0;i<cards.length;i++){ if(!cards[i].classList.contains("flip")) anyClosed=true; }
+  for(var j=0;j<cards.length;j++){ cards[j].classList.toggle("flip",anyClosed); }
+});
+
+/* 4 - nav highlight */
+var links=document.querySelectorAll(".nav a");
+var secs=document.querySelectorAll("section.sec");
+function onScroll(){
+  var best=null, bestTop=-1e9;
+  for(var i=0;i<secs.length;i++){
+    var t=secs[i].getBoundingClientRect().top-90;
+    if(t<=0 && t>bestTop){ bestTop=t; best=secs[i].id; }
+  }
+  for(var j=0;j<links.length;j++){
+    links[j].classList.toggle("on", best && links[j].getAttribute("href")==="#"+best);
+  }
+}
+window.addEventListener("scroll",onScroll,{passive:true});
+onScroll();
+
+/* 5 - labs */
+function num(id){ var el=document.getElementById(id); var v=el?parseFloat(el.value):NaN; return isNaN(v)?0:v; }
+function money(n){
+  var neg=n<0; n=Math.abs(n);
+  var s=n.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});
+  return neg ? "("+s+")" : s;
+}
+function bindLab(ids,fn){
+  for(var i=0;i<ids.length;i++){
+    var el=document.getElementById(ids[i]);
+    if(el){ el.addEventListener("input",fn); }
+  }
+  fn();
+}
+
+if(document.getElementById("l9-out")){
+  bindLab(["l9-cost","l9-res","l9-life","l9-mon","l9-tot","l9-use"],function(){
+    var cost=num("l9-cost"), res=num("l9-res"), life=num("l9-life");
+    var mon=num("l9-mon"), tot=num("l9-tot"), use=num("l9-use");
+    var dep=cost-res;
+    var ann=life>0?dep/life:0;
+    var part=ann*(mon/12);
+    var rate=tot>0?dep/tot:0;
+    var ua=rate*use;
+    document.getElementById("l9-out").innerHTML =
+      "Depreciable cost = "+money(dep)+"<br>"+
+      "Straight-line, full year = <b>"+money(ann)+"</b><br>"+
+      "Straight-line, "+mon+"/12 of a year = <b>"+money(part)+"</b><br>"+
+      "Units-of-activity rate = <b>"+(tot>0?rate.toFixed(4):"0")+"</b> per unit<br>"+
+      "Units-of-activity for the period = <b>"+money(ua)+"</b>";
+  });
+}
+
+if(document.getElementById("l11-out")){
+  bindLab(["l11-face","l11-price","l11-rate","l11-yrs","l11-call","l11-cv"],function(){
+    var face=num("l11-face"), price=num("l11-price"), rate=num("l11-rate");
+    var yrs=num("l11-yrs"), call=num("l11-call"), cv=num("l11-cv");
+    var proceeds=face*price/100;
+    var diff=proceeds-face;
+    var kind = diff>0 ? "premium" : (diff<0 ? "discount" : "issued at face value");
+    var annual=face*rate/100;
+    var totint=annual*yrs;
+    var totcost=totint-diff;
+    var redeem=face*call/100;
+    var gl=cv-redeem;
+    document.getElementById("l11-out").innerHTML =
+      "Issue proceeds = "+money(proceeds)+" &nbsp;<b>"+(diff===0?kind:money(Math.abs(diff))+" "+kind)+"</b><br>"+
+      "Annual cash interest = <b>"+money(annual)+"</b> &nbsp;(face &times; contractual rate)<br>"+
+      "Total interest over "+yrs+" years = "+money(totint)+"<br>"+
+      "Total cost of borrowing = <b>"+money(totcost)+"</b> &nbsp;("+(diff<0?"interest + discount":(diff>0?"interest - premium":"interest only"))+")<br>"+
+      "Redemption price = "+money(redeem)+"<br>"+
+      "On redemption: <b>"+(gl>0?money(gl)+" GAIN":(gl<0?money(-gl)+" LOSS":"no gain or loss"))+"</b>";
+  });
+}
+
+if(document.getElementById("l14-out")){
+  bindLab(["l14-ni","l14-dep","l14-gain","l14-loss","l14-ca","l14-cl"],function(){
+    var ni=num("l14-ni"), dep=num("l14-dep"), gain=num("l14-gain");
+    var loss=num("l14-loss"), ca=num("l14-ca"), cl=num("l14-cl");
+    var total=ni+dep-gain+loss-ca+cl;
+    document.getElementById("l14-out").innerHTML =
+      "Net income &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"+money(ni)+"<br>"+
+      "Add depreciation &nbsp;+ "+money(dep)+"<br>"+
+      "Less gain &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- "+money(gain)+"<br>"+
+      "Add loss &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;+ "+money(loss)+"<br>"+
+      "Current assets "+(ca>=0?"up, so subtract &nbsp;- "+money(ca):"down, so add &nbsp;+ "+money(-ca))+"<br>"+
+      "Current liabilities "+(cl>=0?"up, so add &nbsp;+ "+money(cl):"down, so subtract &nbsp;- "+money(-cl))+"<br>"+
+      "<span style='display:inline-block;margin-top:7px'>Net cash from operating activities = <b>"+money(total)+"</b></span>";
+  });
+}
+})();
+</script>
+</body>
+</html>
